@@ -1,0 +1,197 @@
+{
+  "version": "1.0",
+  "escalation_rules": [
+    {
+      "rule_id": "esc.containment_risk.any",
+      "label": "SJ_ContainmentRisk",
+      "mode": "__any__",
+      "criticality_class": "__any__",
+      "risk": "CRITICAL",
+      "action": "IMMEDIATE_ESCALATION",
+      "notify": ["Control Room Supervisor", "Process Safety Engineer"],
+      "description": "Containment risk is always critical regardless of mode"
+    },
+    {
+      "rule_id": "esc.coupled_escalation.any",
+      "label": "SJ_CoupledEscalationRisk",
+      "mode": "__any__",
+      "criticality_class": "__any__",
+      "risk": "CRITICAL",
+      "action": "IMMEDIATE_ESCALATION",
+      "notify": ["Control Room Supervisor", "Process Safety Engineer"],
+      "description": "Coupled escalation risk is always critical"
+    },
+    {
+      "rule_id": "esc.non_closable.any",
+      "label": "SJ_NonClosableState",
+      "mode": "__any__",
+      "criticality_class": "__any__",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator"],
+      "description": "Non-closable state requires immediate operator review"
+    },
+    {
+      "rule_id": "esc.rupture_tendency.a_plus",
+      "label": "SJ_RuptureTendency",
+      "mode": "__any__",
+      "criticality_class": "A+",
+      "risk": "CRITICAL",
+      "action": "IMMEDIATE_ESCALATION",
+      "notify": ["Control Room Supervisor", "Process Safety Engineer"],
+      "description": "Rupture tendency in A+ criticality zone is always critical"
+    },
+    {
+      "rule_id": "esc.rupture_tendency.a",
+      "label": "SJ_RuptureTendency",
+      "mode": "__any__",
+      "criticality_class": "A",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator"],
+      "description": "Rupture tendency in A criticality zone requires operator review"
+    },
+    {
+      "rule_id": "esc.rupture_tendency.b",
+      "label": "SJ_RuptureTendency",
+      "mode": "__any__",
+      "criticality_class": "B",
+      "risk": "MODERATE",
+      "action": "ENGINEERING_REVIEW",
+      "notify": ["Process Engineer"],
+      "description": "Rupture tendency in B criticality zone triggers engineering review"
+    },
+    {
+      "rule_id": "esc.concrescence_failure.steady_state.a_plus",
+      "label": "SJ_ConcrescenceFailure",
+      "mode": "steady_state",
+      "criticality_class": "A+",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator", "Process Engineer"],
+      "description": "Concrescence failure in A+ zone during steady state — immediate review"
+    },
+    {
+      "rule_id": "esc.concrescence_failure.steady_state.a",
+      "label": "SJ_ConcrescenceFailure",
+      "mode": "steady_state",
+      "criticality_class": "A",
+      "risk": "MODERATE",
+      "action": "ENGINEERING_REVIEW",
+      "notify": ["Process Engineer"],
+      "description": "Concrescence failure in A zone during steady state"
+    },
+    {
+      "rule_id": "esc.concrescence_failure.other",
+      "label": "SJ_ConcrescenceFailure",
+      "mode": "__other__",
+      "criticality_class": "__any__",
+      "risk": "LOW",
+      "action": "LOG_AND_MONITOR",
+      "notify": [],
+      "description": "Concrescence failure outside steady state — log and monitor"
+    },
+    {
+      "rule_id": "esc.accumulating_strain_sustained.a_plus",
+      "label": "SJ_AccumulatingStrain_Sustained",
+      "mode": "__any__",
+      "criticality_class": "A+",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator"],
+      "description": "Sustained strain accumulation in A+ zone"
+    },
+    {
+      "rule_id": "esc.accumulating_strain.a_plus",
+      "label": "SJ_AccumulatingStrain",
+      "mode": "steady_state",
+      "criticality_class": "A+",
+      "risk": "MODERATE",
+      "action": "ENGINEERING_REVIEW",
+      "notify": ["Process Engineer"],
+      "description": "Strain accumulation in A+ zone during steady state"
+    },
+    {
+      "rule_id": "esc.topo_incoherence_critical.any",
+      "label": "SJ_TopologicalIncoherence_Critical",
+      "mode": "__any__",
+      "criticality_class": "__any__",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator"],
+      "description": "Critical topological incoherence always requires operator attention"
+    },
+    {
+      "rule_id": "esc.topo_incoherence.a_plus",
+      "label": "SJ_TopologicalIncoherence",
+      "mode": "steady_state",
+      "criticality_class": "A+",
+      "risk": "MODERATE",
+      "action": "ENGINEERING_REVIEW",
+      "notify": ["Process Engineer"],
+      "description": "Topological incoherence in A+ zone during steady state"
+    },
+    {
+      "rule_id": "esc.physical_incoherence.steady_state.a_plus",
+      "label": "SJ_PhysicalIncoherence",
+      "mode": "steady_state",
+      "criticality_class": "A+",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator"],
+      "description": "Physical incoherence in A+ zone during steady state"
+    },
+    {
+      "rule_id": "esc.physical_incoherence.steady_state.a",
+      "label": "SJ_PhysicalIncoherence",
+      "mode": "steady_state",
+      "criticality_class": "A",
+      "risk": "MODERATE",
+      "action": "ENGINEERING_REVIEW",
+      "notify": ["Process Engineer"],
+      "description": "Physical incoherence in A zone during steady state"
+    },
+    {
+      "rule_id": "esc.mode_violation.any",
+      "label": "SJ_ModeViolation",
+      "mode": "__any__",
+      "criticality_class": "__any__",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator"],
+      "description": "Mode violation always triggers operator review"
+    },
+    {
+      "rule_id": "esc.redundancy_loss.steady_state.a",
+      "label": "SJ_RedundancyLoss",
+      "mode": "steady_state",
+      "criticality_class": "A",
+      "risk": "MODERATE",
+      "action": "ENGINEERING_REVIEW",
+      "notify": ["Process Engineer"],
+      "description": "Redundancy loss during steady state in A zone"
+    },
+    {
+      "rule_id": "esc.redundancy_loss.steady_state.a_plus",
+      "label": "SJ_RedundancyLoss",
+      "mode": "steady_state",
+      "criticality_class": "A+",
+      "risk": "HIGH",
+      "action": "OPERATOR_REVIEW",
+      "notify": ["Control Room Operator"],
+      "description": "Redundancy loss during steady state in A+ zone"
+    }
+  ],
+  "risk_levels": {
+    "CRITICAL": {"label": "Critical — immediate action mandatory", "colour": "red"},
+    "HIGH":     {"label": "High — operator action required",       "colour": "orange"},
+    "MODERATE": {"label": "Moderate — engineering review",         "colour": "yellow"},
+    "LOW":      {"label": "Low — log and monitor",                 "colour": "green"}
+  },
+  "actions": {
+    "IMMEDIATE_ESCALATION": "Page on-call supervisor and safety engineer immediately",
+    "OPERATOR_REVIEW":      "Flag in DCS alarm management; operator to review within 15 min",
+    "ENGINEERING_REVIEW":   "Log in shift report; engineer to review at next opportunity",
+    "LOG_AND_MONITOR":      "Write to audit log; no action required unless pattern persists"
+  }
+}

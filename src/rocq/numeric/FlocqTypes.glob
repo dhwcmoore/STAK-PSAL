@@ -1,0 +1,128 @@
+DIGEST 56058c0bb01fc13af6abc87645154a47
+FFlocqTypes
+R102:107 Stdlib.QArith.QArith <> <> lib
+R137:141 Stdlib.Reals.Reals <> <> lib
+R171:176 Stdlib.Strings.String <> <> lib
+R206:209 Stdlib.Lists.List <> <> lib
+R238:246 Flocq.Core.Defs <> <> lib
+R264:283 Flocq.IEEE754.Binary <> <> lib
+R301:318 Flocq.IEEE754.Bits <> <> lib
+R336:350 Flocq.Core.Raux <> <> lib
+def 454:460 <> float64
+R465:476 Flocq.IEEE754.Binary <> binary_float ind
+def 499:528 <> classification_precision_bound
+R532:532 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R539:541 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+rec 559:574 <> VerifiedBoundary
+proj 583:596 <> lower_rational
+proj 605:618 <> upper_rational
+proj 627:637 <> lower_float
+proj 652:662 <> upper_float
+proj 677:684 <> category
+proj 698:715 <> precision_verified
+R600:600 Stdlib.QArith.QArith_base <> Q rec
+R622:622 Stdlib.QArith.QArith_base <> Q rec
+R641:647 FlocqTypes <> float64 def
+R666:672 FlocqTypes <> float64 def
+R688:693 Stdlib.Strings.String <> string ind
+R723:723 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R808:817 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R902:902 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R775:777 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R724:727 Stdlib.Reals.Rbasic_fun <> Rabs def
+R748:750 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R730:732 Stdlib.Reals.Rdefinitions <> Q2R def
+R734:747 FlocqTypes <> lower_rational:2 meth
+R751:753 Flocq.IEEE754.Binary <> B2R def
+R763:773 FlocqTypes <> lower_float:4 meth
+R778:807 FlocqTypes <> classification_precision_bound def
+R869:871 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R818:821 Stdlib.Reals.Rbasic_fun <> Rabs def
+R842:844 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R824:826 Stdlib.Reals.Rdefinitions <> Q2R def
+R828:841 FlocqTypes <> upper_rational:3 meth
+R845:847 Flocq.IEEE754.Binary <> B2R def
+R857:867 FlocqTypes <> upper_float:5 meth
+R872:901 FlocqTypes <> classification_precision_bound def
+rec 915:928 <> VerifiedDomain
+proj 942:952 <> domain_name
+proj 966:981 <> measurement_unit
+proj 995:1004 <> boundaries
+proj 1033:1045 <> global_bounds
+proj 1070:1091 <> domain_precision_bound
+R956:961 Stdlib.Strings.String <> string ind
+R985:990 Stdlib.Strings.String <> string ind
+R1008:1011 Corelib.Init.Datatypes <> list ind
+R1013:1028 FlocqTypes <> VerifiedBoundary rec
+R1056:1058 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1049:1055 FlocqTypes <> float64 def
+R1059:1065 FlocqTypes <> float64 def
+R1095:1095 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+def 1112:1115 <> QtoR
+R1122:1122 Stdlib.QArith.QArith_base <> Q rec
+binder 1118:1118 <> q:14
+R1127:1127 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1132:1134 Stdlib.Reals.Rdefinitions <> Q2R def
+R1136:1136 FlocqTypes <> q:14 var
+def 1151:1155 <> B2R64
+R1162:1168 FlocqTypes <> float64 def
+binder 1158:1158 <> f:15
+R1173:1173 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1178:1180 Flocq.IEEE754.Binary <> B2R def
+R1190:1190 FlocqTypes <> f:15 var
+def 1205:1221 <> in_boundary_range
+R1228:1234 FlocqTypes <> float64 def
+binder 1224:1224 <> x:16
+R1242:1257 FlocqTypes <> VerifiedBoundary rec
+binder 1238:1238 <> b:17
+R1262:1265 Corelib.Init.Datatypes <> bool ind
+R1278:1285 Flocq.IEEE754.Binary <> Bcompare def
+R1298:1308 FlocqTypes <> lower_float proj
+R1295:1295 FlocqTypes <> b:17 var
+R1311:1311 FlocqTypes <> x:16 var
+R1322:1325 Corelib.Init.Datatypes <> Some constr
+R1327:1328 Corelib.Init.Datatypes <> Eq constr
+R1333:1336 Corelib.Init.Datatypes <> true constr
+R1342:1345 Corelib.Init.Datatypes <> Some constr
+R1347:1348 Corelib.Init.Datatypes <> Lt constr
+R1365:1372 Flocq.IEEE754.Binary <> Bcompare def
+R1382:1382 FlocqTypes <> x:16 var
+R1387:1397 FlocqTypes <> upper_float proj
+R1384:1384 FlocqTypes <> b:17 var
+R1413:1416 Corelib.Init.Datatypes <> Some constr
+R1418:1419 Corelib.Init.Datatypes <> Lt constr
+R1424:1427 Corelib.Init.Datatypes <> true constr
+R1437:1440 Corelib.Init.Datatypes <> Some constr
+R1442:1443 Corelib.Init.Datatypes <> Eq constr
+R1448:1451 Corelib.Init.Datatypes <> true constr
+R1466:1470 Corelib.Init.Datatypes <> false constr
+R1491:1495 Corelib.Init.Datatypes <> false constr
+def 1514:1532 <> find_category_flocq
+R1548:1551 Corelib.Init.Datatypes <> list ind
+R1553:1568 FlocqTypes <> VerifiedBoundary rec
+binder 1535:1544 <> boundaries:18
+R1576:1582 FlocqTypes <> float64 def
+binder 1572:1572 <> x:19
+R1587:1592 Corelib.Init.Datatypes <> option ind
+R1594:1599 Stdlib.Strings.String <> string ind
+R1612:1621 FlocqTypes <> boundaries:18 var
+R1632:1634 Corelib.Init.Datatypes <> nil constr
+R1639:1642 Corelib.Init.Datatypes <> None constr
+R1649:1652 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1668:1684 FlocqTypes <> in_boundary_range def
+R1686:1686 FlocqTypes <> x:19 var
+R1722:1740 FlocqTypes <> find_category_flocq:20 def
+R1747:1747 FlocqTypes <> x:19 var
+R1695:1698 Corelib.Init.Datatypes <> Some constr
+R1703:1710 FlocqTypes <> category proj
+def 1768:1784 <> classify_rational
+R1791:1791 Stdlib.QArith.QArith_base <> Q rec
+binder 1787:1787 <> x:22
+R1804:1807 Corelib.Init.Datatypes <> list ind
+R1809:1824 FlocqTypes <> VerifiedBoundary rec
+binder 1795:1800 <> bounds:23
+R1829:1834 Stdlib.Strings.String <> string ind
+R1847:1852 FlocqTypes <> bounds:23 var
+R1863:1865 Corelib.Init.Datatypes <> nil constr
+R1895:1898 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1908:1915 FlocqTypes <> category proj

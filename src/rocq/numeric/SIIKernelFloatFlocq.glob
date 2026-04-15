@@ -1,0 +1,11 @@
+DIGEST 58fb4ca618432464dde5e92b3342c41f
+FSIIKernelFloatFlocq
+R27:31 Stdlib.Reals.Reals <> <> lib
+R61:71 Stdlib.Reals.RIneq <> <> lib
+R101:116 Stdlib.Reals.Rbasic_fun <> <> lib
+R146:148 Stdlib.micromega.Lra <> <> lib
+R178:192 Stdlib.micromega.Psatz <> <> lib
+R222:227 Stdlib.ZArith.ZArith <> <> lib
+R257:265 Flocq.Core.Defs <> <> lib
+R294:306 Flocq.Core.Round_NE <> <> lib
+R335:350 Flocq.Core.Generic_fmt <> <> lib

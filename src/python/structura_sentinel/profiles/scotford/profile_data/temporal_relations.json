@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "relations_by_region": {
+    "HC01-FeedLoop": {
+      "steady_state": [
+        {
+          "relation_id": "temp.hc01.feed.flow_stability",
+          "source": "P-204A",
+          "target": null,
+          "type": "monotonic_stability",
+          "direction": "decrease",
+          "threshold_rate": 100.0,
+          "weight": 0.8,
+          "description": "Feed pump flow should not trend significantly downward in steady state (m³/h per step)"
+        },
+        {
+          "relation_id": "temp.hc01.feed.reactor_pressure_stability",
+          "source": "R-101",
+          "target": null,
+          "type": "monotonic_stability",
+          "direction": "increase",
+          "threshold_rate": 2.0,
+          "weight": 0.6,
+          "description": "Reactor pressure should not trend upward in steady state (psi per step)"
+        }
+      ],
+      "partial_load": [
+        {
+          "relation_id": "temp.hc01.feed.flow_stability_pl",
+          "source": "P-204A",
+          "target": null,
+          "type": "monotonic_stability",
+          "direction": "decrease",
+          "threshold_rate": 150.0,
+          "weight": 0.6,
+          "description": "Feed flow stability threshold relaxed during partial-load ramp (m³/h per step)"
+        }
+      ]
+    },
+    "HC01-HighPressure": {
+      "steady_state": [
+        {
+          "relation_id": "temp.hc01.hp.reactor_pressure_stability",
+          "source": "R-101",
+          "target": null,
+          "type": "monotonic_stability",
+          "direction": "increase",
+          "threshold_rate": 3.0,
+          "weight": 0.9,
+          "description": "Reactor pressure in high-pressure zone must not trend upward in steady state (psi per step)"
+        }
+      ]
+    },
+    "HC01-RecycleLoop": {
+      "steady_state": [
+        {
+          "relation_id": "temp.hc01.recycle.reactor_pressure_stability",
+          "source": "R-101",
+          "target": null,
+          "type": "monotonic_stability",
+          "direction": "any",
+          "threshold_rate": 5.0,
+          "weight": 0.7,
+          "description": "Reactor pressure in recycle loop should not drift in steady state (psi per step)"
+        }
+      ]
+    },
+    "HC01-Containment": {
+      "steady_state": [
+        {
+          "relation_id": "temp.hc01.contain.reactor_pressure_stability",
+          "source": "R-101",
+          "target": null,
+          "type": "monotonic_stability",
+          "direction": "increase",
+          "threshold_rate": 1.5,
+          "weight": 1.0,
+          "description": "Containment reactor pressure: stricter drift limit in steady state (psi per step)"
+        }
+      ]
+    },
+    "HT01-FeedLoop": {
+      "steady_state": []
+    }
+  }
+}

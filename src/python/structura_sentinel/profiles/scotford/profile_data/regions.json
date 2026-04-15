@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "regions": [
+    {
+      "region_id": "HC01-FeedLoop",
+      "unit": "upgrader",
+      "region_type": "unit",
+      "safety_criticality": "safety_critical",
+      "member_components": ["FeedLine-17", "P-204A", "P-204B", "E-401A", "E-401B", "R-101"],
+      "boundary_components": ["FeedLine-17", "R-101"],
+      "required_sensors": ["PT-8812", "FT-8801", "FT-8802", "TT-8801"],
+      "notes": "Primary hydrocracker feed loop — highest-consequence region"
+    },
+    {
+      "region_id": "HC01-RecycleLoop",
+      "unit": "upgrader",
+      "region_type": "unit",
+      "safety_criticality": "high",
+      "member_components": ["R-101", "K-301A", "K-301B", "H2-MakeupLine"],
+      "boundary_components": ["R-101", "H2-MakeupLine"],
+      "required_sensors": ["PT-8801", "PT-8802", "FT-8801"],
+      "notes": "Hydrogen recycle loop — must be closed in steady state"
+    },
+    {
+      "region_id": "HC01-Containment",
+      "unit": "upgrader",
+      "region_type": "containment",
+      "safety_criticality": "safety_critical",
+      "member_components": ["R-101", "PSV-8801", "Flare-Header"],
+      "boundary_components": ["PSV-8801"],
+      "required_sensors": ["PT-8812"],
+      "notes": "Hydrocracker reactor containment boundary — relief path must remain intact"
+    },
+    {
+      "region_id": "HC01-HighPressure",
+      "unit": "upgrader",
+      "region_type": "high_pressure",
+      "safety_criticality": "safety_critical",
+      "member_components": ["R-101", "E-401A", "E-401B", "P-204A", "P-204B"],
+      "boundary_components": ["P-204A", "P-204B"],
+      "required_sensors": ["PT-8801", "PT-8802", "PT-8812"],
+      "notes": "High-pressure zone — pressure envelope must be maintained"
+    },
+    {
+      "region_id": "HT01-FeedLoop",
+      "unit": "hydrotreater",
+      "region_type": "unit",
+      "safety_criticality": "high",
+      "member_components": ["HT-Feed-01", "Hydrotreater-01", "HT-Effluent-01"],
+      "boundary_components": ["HT-Feed-01", "HT-Effluent-01"],
+      "required_sensors": ["PT-7001", "PT-7002", "FT-7001", "TT-7001"],
+      "notes": "Hydrotreater feed loop"
+    }
+  ]
+}

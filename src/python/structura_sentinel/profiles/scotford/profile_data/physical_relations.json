@@ -1,0 +1,118 @@
+{
+  "version": "1.0",
+  "relations_by_region": {
+    "HC01-FeedLoop": {
+      "steady_state": [
+        {
+          "relation_id": "phys.hc01.feed.flow_range",
+          "source": "P-204A",
+          "target": null,
+          "type": "range_check",
+          "lo": 600.0,
+          "hi": 1600.0,
+          "weight": 0.7,
+          "description": "Feed pump A flow within nominal operating range (m³/h)"
+        },
+        {
+          "relation_id": "phys.hc01.feed.reactor_pressure_range",
+          "source": "R-101",
+          "target": null,
+          "type": "range_check",
+          "lo": 150.0,
+          "hi": 225.0,
+          "weight": 0.5,
+          "description": "Reactor pressure within safe operating envelope (psi)"
+        }
+      ],
+      "partial_load": [
+        {
+          "relation_id": "phys.hc01.feed.flow_range_pl",
+          "source": "P-204A",
+          "target": null,
+          "type": "range_check",
+          "lo": 300.0,
+          "hi": 900.0,
+          "weight": 0.7,
+          "description": "Feed pump flow within partial-load envelope (m³/h)"
+        },
+        {
+          "relation_id": "phys.hc01.feed.reactor_pressure_range_pl",
+          "source": "R-101",
+          "target": null,
+          "type": "range_check",
+          "lo": 120.0,
+          "hi": 225.0,
+          "weight": 0.5,
+          "description": "Reactor pressure within partial-load safe envelope (psi)"
+        }
+      ]
+    },
+    "HC01-HighPressure": {
+      "steady_state": [
+        {
+          "relation_id": "phys.hc01.hp.reactor_pressure_range",
+          "source": "R-101",
+          "target": null,
+          "type": "range_check",
+          "lo": 150.0,
+          "hi": 250.0,
+          "weight": 0.9,
+          "description": "Reactor pressure within high-pressure containment limit (psi)"
+        },
+        {
+          "relation_id": "phys.hc01.hp.pump_flow_ratio",
+          "source": "P-204A",
+          "target": "P-204B",
+          "type": "ratio_invariant",
+          "lo": 0.75,
+          "hi": 1.33,
+          "weight": 0.6,
+          "description": "Redundant pump flows within 33% of each other (active-active mode)"
+        }
+      ],
+      "partial_load": [
+        {
+          "relation_id": "phys.hc01.hp.reactor_pressure_range_pl",
+          "source": "R-101",
+          "target": null,
+          "type": "range_check",
+          "lo": 120.0,
+          "hi": 250.0,
+          "weight": 0.9,
+          "description": "Reactor pressure within partial-load containment limit (psi)"
+        }
+      ]
+    },
+    "HC01-RecycleLoop": {
+      "steady_state": [
+        {
+          "relation_id": "phys.hc01.recycle.reactor_pressure_range",
+          "source": "R-101",
+          "target": null,
+          "type": "range_check",
+          "lo": 150.0,
+          "hi": 225.0,
+          "weight": 0.8,
+          "description": "Reactor pressure within recycle loop steady-state envelope (psi)"
+        }
+      ]
+    },
+    "HC01-Containment": {
+      "steady_state": [
+        {
+          "relation_id": "phys.hc01.contain.reactor_pressure_limit",
+          "source": "R-101",
+          "target": null,
+          "type": "range_check",
+          "lo": 0.0,
+          "hi": 250.0,
+          "weight": 1.0,
+          "description": "Reactor pressure must not exceed containment design limit (psi)"
+        }
+      ]
+    },
+    "HT01-FeedLoop": {
+      "steady_state": []
+    }
+  }
+}

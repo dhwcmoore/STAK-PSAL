@@ -1,0 +1,209 @@
+{
+  "dataset": "tep",
+  "bridge_version": "v2",
+  "units": {
+    "reactor": {
+      "description": "Continuous stirred-tank reactor state variables",
+      "required_roles": [
+        "pressure",
+        "temperature",
+        "level"
+      ],
+      "variables": {
+        "pressure": {
+          "canonical_name": "reactor_pressure",
+          "aliases": [
+            "P1",
+            "reactor_pressure",
+            "xmeas_7",
+            "reactor_P"
+          ]
+        },
+        "temperature": {
+          "canonical_name": "reactor_temperature",
+          "aliases": [
+            "T1",
+            "reactor_temperature",
+            "xmeas_9",
+            "reactor_T"
+          ]
+        },
+        "level": {
+          "canonical_name": "reactor_level",
+          "aliases": [
+            "L1",
+            "reactor_level",
+            "xmeas_8",
+            "reactor_L"
+          ]
+        }
+      }
+    },
+    "separator": {
+      "description": "Separator vessel state variables",
+      "required_roles": [
+        "pressure",
+        "level"
+      ],
+      "variables": {
+        "pressure": {
+          "canonical_name": "separator_pressure",
+          "aliases": [
+            "P2",
+            "separator_pressure",
+            "xmeas_13",
+            "separator_P"
+          ]
+        },
+        "level": {
+          "canonical_name": "separator_level",
+          "aliases": [
+            "L2",
+            "separator_level",
+            "xmeas_12",
+            "separator_L"
+          ]
+        }
+      }
+    },
+    "compressor": {
+      "description": "Recycle compressor variables",
+      "required_roles": [
+        "flow",
+        "power"
+      ],
+      "variables": {
+        "flow": {
+          "canonical_name": "recycle_flow",
+          "aliases": [
+            "F3",
+            "recycle_flow",
+            "xmeas_22",
+            "compressor_flow"
+          ]
+        },
+        "power": {
+          "canonical_name": "compressor_power",
+          "aliases": [
+            "W3",
+            "compressor_power",
+            "compressor_work",
+            "xmv_9"
+          ]
+        }
+      }
+    },
+    "stripper": {
+      "description": "Stripper state variables",
+      "required_roles": [],
+      "variables": {
+        "level": {
+          "canonical_name": "stripper_level",
+          "aliases": [
+            "L3",
+            "stripper_level",
+            "xmeas_15",
+            "stripper_L"
+          ]
+        }
+      }
+    },
+    "condenser": {
+      "description": "Condenser-related variables",
+      "required_roles": [],
+      "variables": {
+        "cooling_duty": {
+          "canonical_name": "condenser_duty",
+          "aliases": [
+            "Qcond",
+            "condenser_duty",
+            "cooling_duty"
+          ]
+        }
+      }
+    },
+    "feed_composition": {
+      "description": "Reactor feed stream (stream 6) composition. B is the inert component directly stepped in IDV2. F byproduct tracks the controller response to inert buildup.",
+      "required_roles": [],
+      "variables": {
+        "b_inert": {
+          "canonical_name": "feed_b_inert",
+          "aliases": [
+            "xmeas_24",
+            "feed_b_inert",
+            "B_feed"
+          ]
+        },
+        "f_byproduct": {
+          "canonical_name": "feed_f_byproduct",
+          "aliases": [
+            "xmeas_28",
+            "feed_f_byproduct",
+            "F_feed"
+          ]
+        }
+      }
+    },
+    "purge": {
+      "description": "Recycle purge stream (stream 9) composition. G in purge is a strong indicator of recycle loop compositional shift under IDV2.",
+      "required_roles": [],
+      "variables": {
+        "g_product_purge": {
+          "canonical_name": "purge_g_product",
+          "aliases": [
+            "xmeas_34",
+            "purge_g_product",
+            "G_purge"
+          ]
+        }
+      }
+    }
+  },
+  "loops": [
+    {
+      "name": "reactor_recycle_loop",
+      "betti_dimension": 1,
+      "description": "Primary recycle loop spanning reactor, separator, compressor, and recycle composition. Includes feed and purge composition signals for IDV2 sensitivity.",
+      "nodes": [
+        "reactor",
+        "separator",
+        "compressor"
+      ],
+      "roles_used": [
+        "reactor.pressure",
+        "reactor.temperature",
+        "reactor.level",
+        "separator.pressure",
+        "separator.level",
+        "compressor.flow",
+        "compressor.power"
+      ],
+      "composition_loop_candidates": [
+        "feed_composition.f_byproduct",
+        "purge.g_product_purge"
+      ],
+      "composition_loop_note": "F-byproduct and G-purge show strong IDV2 response (-34%/-33%) but also drift in nominal operation. Suitable for PELT-detrended or separate composition loop \u2014 not stable enough for raw single-eps proximity graph."
+    }
+  ],
+  "structural_groups": {
+    "recycle_stability_group": [
+      "reactor.pressure",
+      "separator.pressure",
+      "compressor.flow"
+    ],
+    "inventory_balance_group": [
+      "reactor.level",
+      "separator.level",
+      "stripper.level"
+    ],
+    "thermal_response_group": [
+      "reactor.temperature",
+      "condenser.cooling_duty"
+    ],
+    "composition_stability_group": [
+      "feed_composition.b_inert",
+      "feed_composition.f_byproduct",
+      "purge.g_product_purge"
+    ]
+  }
+}

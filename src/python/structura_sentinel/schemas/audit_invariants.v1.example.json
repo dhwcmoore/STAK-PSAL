@@ -1,0 +1,35 @@
+{
+  "schema_version": "audit_invariants.v1",
+  "audit_id": "example",
+  "created_utc": "2026-01-01T00:00:00Z",
+  "source": {
+    "engine": "example_engine",
+    "engine_version": "0.0.0",
+    "inputs_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "complex_summary": {
+    "max_dim": 2,
+    "cell_counts": {
+      "0": 3,
+      "1": 3,
+      "2": 1
+    },
+    "boundary_squared_zero_verified": true
+  },
+  "homology": {
+    "betti": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "torsion": {
+      "0": [],
+      "1": [],
+      "2": []
+    }
+  },
+  "integrity": {
+    "payload_sha256": "bbac52ddab93f6919f0b31f96f9111be5efaf01a71e5cf472942423e57f3583e",
+    "signature_optional": null
+  }
+}

@@ -1,0 +1,304 @@
+DIGEST eac5b80fb2dbd44752639655c4af3e4a
+FSIINumeric.SII_Flocq_Bridge
+R775:780 Stdlib.Strings.String <> <> lib
+R782:785 Stdlib.Lists.List <> <> lib
+R787:791 Stdlib.Arith.Arith <> <> lib
+R793:796 Stdlib.Bool.Bool <> <> lib
+R825:833 Flocq.Core.Defs <> <> lib
+R835:843 Flocq.Core.Raux <> <> lib
+R873:898 Stdlib.extraction.ExtrOcamlNatInt <> <> lib
+R928:959 Stdlib.extraction.ExtrOcamlNativeString <> <> lib
+R969:981 Stdlib.Lists.List ListNotations <> mod
+ax 1384:1392 <> float_val
+ax 1412:1421 <> float_zero
+R1429:1437 SIINumeric.SII_Flocq_Bridge <> float_val defax
+ax 1511:1518 <> float_le
+R1537:1540 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1528:1536 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1550:1553 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1541:1549 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1554:1557 Corelib.Init.Datatypes <> bool ind
+ax 1630:1637 <> float_lt
+R1656:1659 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1647:1655 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1669:1672 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1660:1668 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1673:1676 Corelib.Init.Datatypes <> bool ind
+ax 1750:1762 <> float_sub_abs
+R1776:1779 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1767:1775 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1789:1792 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1780:1788 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1793:1801 SIINumeric.SII_Flocq_Bridge <> float_val defax
+ax 1868:1878 <> float_min_f
+R1894:1897 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1885:1893 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1907:1910 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1898:1906 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R1911:1919 SIINumeric.SII_Flocq_Bridge <> float_val defax
+ax 1986:1998 <> float_max_val
+R2003:2011 SIINumeric.SII_Flocq_Bridge <> float_val defax
+ax 2097:2109 <> threshold_low
+R2114:2122 SIINumeric.SII_Flocq_Bridge <> float_val defax
+ax 2135:2148 <> threshold_high
+R2152:2160 SIINumeric.SII_Flocq_Bridge <> float_val defax
+rec 3066:3082 <> verified_boundary
+proj 3103:3116 <> lower_rational
+proj 3141:3154 <> upper_rational
+proj 3179:3189 <> lower_float
+proj 3217:3227 <> upper_float
+proj 3255:3262 <> category
+R3128:3136 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R3166:3174 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R3204:3212 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R3242:3250 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R3280:3285 Stdlib.Strings.String <> string ind
+rec 3298:3312 <> verified_domain
+proj 3333:3343 <> domain_name
+proj 3368:3383 <> measurement_unit
+proj 3403:3412 <> boundaries
+proj 3454:3466 <> global_bounds
+proj 3504:3525 <> domain_precision_bound
+R3358:3363 Stdlib.Strings.String <> string ind
+R3393:3398 Stdlib.Strings.String <> string ind
+R3428:3431 Corelib.Init.Datatypes <> list ind
+R3433:3449 SIINumeric.SII_Flocq_Bridge <> verified_boundary rec
+R3488:3490 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R3479:3487 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R3491:3499 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R3529:3537 SIINumeric.SII_Flocq_Bridge <> float_val defax
+def 3992:4008 <> boundary_inverted
+R4015:4031 SIINumeric.SII_Flocq_Bridge <> verified_boundary rec
+binder 4011:4011 <> b:31
+R4036:4039 Corelib.Init.Datatypes <> bool ind
+R4046:4053 SIINumeric.SII_Flocq_Bridge <> float_lt defax
+R4056:4069 SIINumeric.SII_Flocq_Bridge <> upper_rational proj
+R4071:4071 SIINumeric.SII_Flocq_Bridge <> b:31 var
+R4075:4088 SIINumeric.SII_Flocq_Bridge <> lower_rational proj
+R4090:4090 SIINumeric.SII_Flocq_Bridge <> b:31 var
+def 4181:4200 <> in_boundary_rational
+R4207:4215 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 4203:4203 <> x:32
+R4223:4239 SIINumeric.SII_Flocq_Bridge <> verified_boundary rec
+binder 4219:4219 <> b:33
+R4244:4247 Corelib.Init.Datatypes <> bool ind
+R4254:4257 Corelib.Init.Datatypes <> andb def
+R4292:4299 SIINumeric.SII_Flocq_Bridge <> float_le defax
+R4301:4301 SIINumeric.SII_Flocq_Bridge <> x:32 var
+R4304:4317 SIINumeric.SII_Flocq_Bridge <> upper_rational proj
+R4319:4319 SIINumeric.SII_Flocq_Bridge <> b:33 var
+R4260:4267 SIINumeric.SII_Flocq_Bridge <> float_le defax
+R4270:4283 SIINumeric.SII_Flocq_Bridge <> lower_rational proj
+R4285:4285 SIINumeric.SII_Flocq_Bridge <> b:33 var
+R4288:4288 SIINumeric.SII_Flocq_Bridge <> x:32 var
+def 4610:4622 <> find_category
+R4629:4637 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 4625:4625 <> x:34
+R4646:4649 Corelib.Init.Datatypes <> list ind
+R4651:4667 SIINumeric.SII_Flocq_Bridge <> verified_boundary rec
+binder 4641:4642 <> bs:35
+R4676:4681 Corelib.Init.Datatypes <> option ind
+R4683:4688 Stdlib.Strings.String <> string ind
+R4701:4702 SIINumeric.SII_Flocq_Bridge <> bs:35 var
+R4713:4714 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R4726:4729 Corelib.Init.Datatypes <> None constr
+R4736:4739 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4755:4771 SIINumeric.SII_Flocq_Bridge <> boundary_inverted def
+R4797:4816 SIINumeric.SII_Flocq_Bridge <> in_boundary_rational def
+R4818:4818 SIINumeric.SII_Flocq_Bridge <> x:34 var
+R4854:4866 SIINumeric.SII_Flocq_Bridge <> find_category:36 def
+R4868:4868 SIINumeric.SII_Flocq_Bridge <> x:34 var
+R4827:4830 Corelib.Init.Datatypes <> Some constr
+R4833:4840 SIINumeric.SII_Flocq_Bridge <> category proj
+R4780:4783 Corelib.Init.Datatypes <> None constr
+def 4894:4907 <> classify_flocq
+R4914:4928 SIINumeric.SII_Flocq_Bridge <> verified_domain rec
+binder 4910:4910 <> d:38
+R4936:4944 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 4932:4932 <> x:39
+R4949:4954 Stdlib.Strings.String <> string ind
+R4967:4979 SIINumeric.SII_Flocq_Bridge <> find_category def
+R4981:4981 SIINumeric.SII_Flocq_Bridge <> x:39 var
+R4984:4993 SIINumeric.SII_Flocq_Bridge <> boundaries proj
+R4995:4995 SIINumeric.SII_Flocq_Bridge <> d:38 var
+R5007:5010 Corelib.Init.Datatypes <> Some constr
+R5023:5026 Corelib.Init.Datatypes <> None constr
+def 5406:5431 <> min_distance_to_boundaries
+R5442:5450 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 5438:5438 <> x:40
+R5459:5462 Corelib.Init.Datatypes <> list ind
+R5464:5480 SIINumeric.SII_Flocq_Bridge <> verified_boundary rec
+binder 5454:5455 <> bs:41
+R5485:5493 SIINumeric.SII_Flocq_Bridge <> float_val defax
+R5506:5507 SIINumeric.SII_Flocq_Bridge <> bs:41 var
+R5518:5519 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R5531:5543 SIINumeric.SII_Flocq_Bridge <> float_max_val defax
+R5550:5553 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R5579:5591 SIINumeric.SII_Flocq_Bridge <> float_sub_abs defax
+R5593:5593 SIINumeric.SII_Flocq_Bridge <> x:40 var
+R5596:5609 SIINumeric.SII_Flocq_Bridge <> lower_rational proj
+binder 5570:5571 <> dl:44
+R5634:5646 SIINumeric.SII_Flocq_Bridge <> float_sub_abs defax
+R5648:5648 SIINumeric.SII_Flocq_Bridge <> x:40 var
+R5651:5664 SIINumeric.SII_Flocq_Bridge <> upper_rational proj
+binder 5625:5626 <> du:45
+R5689:5699 SIINumeric.SII_Flocq_Bridge <> float_min_f defax
+R5701:5702 SIINumeric.SII_Flocq_Bridge <> dl:44 var
+R5704:5705 SIINumeric.SII_Flocq_Bridge <> du:45 var
+binder 5680:5684 <> local:46
+R5714:5724 SIINumeric.SII_Flocq_Bridge <> float_min_f defax
+R5726:5730 SIINumeric.SII_Flocq_Bridge <> local:46 var
+R5733:5758 SIINumeric.SII_Flocq_Bridge <> min_distance_to_boundaries:42 def
+R5760:5760 SIINumeric.SII_Flocq_Bridge <> x:40 var
+def 6063:6084 <> confidence_level_flocq
+R6091:6105 SIINumeric.SII_Flocq_Bridge <> verified_domain rec
+binder 6087:6087 <> d:47
+R6113:6121 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 6109:6109 <> x:48
+R6126:6128 Corelib.Init.Datatypes <> nat ind
+R6147:6172 SIINumeric.SII_Flocq_Bridge <> min_distance_to_boundaries def
+R6174:6174 SIINumeric.SII_Flocq_Bridge <> x:48 var
+R6177:6186 SIINumeric.SII_Flocq_Bridge <> boundaries proj
+R6188:6188 SIINumeric.SII_Flocq_Bridge <> d:47 var
+binder 6139:6142 <> dist:49
+R6199:6206 SIINumeric.SII_Flocq_Bridge <> float_lt defax
+R6208:6211 SIINumeric.SII_Flocq_Bridge <> dist:49 var
+R6213:6225 SIINumeric.SII_Flocq_Bridge <> threshold_low defax
+R6245:6252 SIINumeric.SII_Flocq_Bridge <> float_lt defax
+R6254:6257 SIINumeric.SII_Flocq_Bridge <> dist:49 var
+R6259:6272 SIINumeric.SII_Flocq_Bridge <> threshold_high defax
+prf 6597:6617 <> find_category_witness
+R6636:6639 Corelib.Init.Datatypes <> list ind
+R6641:6657 SIINumeric.SII_Flocq_Bridge <> verified_boundary rec
+binder 6631:6632 <> bs:50
+R6665:6673 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 6661:6661 <> x:51
+R6683:6688 Stdlib.Strings.String <> string ind
+binder 6677:6679 <> cat:52
+R6723:6728 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6712:6714 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6694:6706 SIINumeric.SII_Flocq_Bridge <> find_category def
+R6708:6708 SIINumeric.SII_Flocq_Bridge <> x:51 var
+R6710:6711 SIINumeric.SII_Flocq_Bridge <> bs:50 var
+R6715:6718 Corelib.Init.Datatypes <> Some constr
+R6720:6722 SIINumeric.SII_Flocq_Bridge <> cat:52 var
+R6729:6735 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R6737:6742 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 6736:6736 <> b:53
+R6750:6780 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6743:6744 Stdlib.Lists.List <> In def
+R6748:6749 SIINumeric.SII_Flocq_Bridge <> bs:50 var
+R6746:6746 SIINumeric.SII_Flocq_Bridge <> b:53 var
+R6808:6818 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6800:6802 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6781:6797 SIINumeric.SII_Flocq_Bridge <> boundary_inverted def
+R6799:6799 SIINumeric.SII_Flocq_Bridge <> b:53 var
+R6803:6807 Corelib.Init.Datatypes <> false constr
+R6850:6857 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6843:6845 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6819:6838 SIINumeric.SII_Flocq_Bridge <> in_boundary_rational def
+R6840:6840 SIINumeric.SII_Flocq_Bridge <> x:51 var
+R6842:6842 SIINumeric.SII_Flocq_Bridge <> b:53 var
+R6846:6849 Corelib.Init.Datatypes <> true constr
+R6868:6870 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6858:6865 SIINumeric.SII_Flocq_Bridge <> category proj
+R6867:6867 SIINumeric.SII_Flocq_Bridge <> b:53 var
+R6871:6873 SIINumeric.SII_Flocq_Bridge <> cat:52 var
+R6993:7009 SIINumeric.SII_Flocq_Bridge <> boundary_inverted def
+R6993:7009 SIINumeric.SII_Flocq_Bridge <> boundary_inverted def
+R7069:7088 SIINumeric.SII_Flocq_Bridge <> in_boundary_rational def
+R7069:7088 SIINumeric.SII_Flocq_Bridge <> in_boundary_rational def
+R7459:7462 Corelib.Init.Logic <> conj constr
+R7471:7474 Corelib.Init.Logic <> conj constr
+R7459:7462 Corelib.Init.Logic <> conj constr
+R7471:7474 Corelib.Init.Logic <> conj constr
+prf 7612:7637 <> inverted_boundary_rejected
+R7655:7663 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 7651:7651 <> x:54
+R7671:7687 SIINumeric.SII_Flocq_Bridge <> verified_boundary rec
+binder 7667:7667 <> b:55
+R7719:7724 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7712:7714 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7693:7709 SIINumeric.SII_Flocq_Bridge <> boundary_inverted def
+R7711:7711 SIINumeric.SII_Flocq_Bridge <> b:55 var
+R7715:7718 Corelib.Init.Datatypes <> true constr
+R7744:7746 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7725:7737 SIINumeric.SII_Flocq_Bridge <> find_category def
+R7739:7739 SIINumeric.SII_Flocq_Bridge <> x:54 var
+R7741:7741 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7743:7743 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7742:7742 SIINumeric.SII_Flocq_Bridge <> b:55 var
+R7747:7750 Corelib.Init.Datatypes <> None constr
+prf 7895:7916 <> classify_deterministic
+R7934:7948 SIINumeric.SII_Flocq_Bridge <> verified_domain rec
+binder 7930:7930 <> d:56
+R7956:7964 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 7952:7952 <> x:57
+R7988:7990 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7970:7983 SIINumeric.SII_Flocq_Bridge <> classify_flocq def
+R7985:7985 SIINumeric.SII_Flocq_Bridge <> d:56 var
+R7987:7987 SIINumeric.SII_Flocq_Bridge <> x:57 var
+R7991:8004 SIINumeric.SII_Flocq_Bridge <> classify_flocq def
+R8006:8006 SIINumeric.SII_Flocq_Bridge <> d:56 var
+R8008:8008 SIINumeric.SII_Flocq_Bridge <> x:57 var
+prf 8183:8200 <> classify_soundness
+R8218:8232 SIINumeric.SII_Flocq_Bridge <> verified_domain rec
+binder 8214:8214 <> d:58
+R8240:8248 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 8236:8236 <> x:59
+R8256:8261 Stdlib.Strings.String <> string ind
+binder 8252:8252 <> s:60
+R8289:8294 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8285:8287 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8267:8280 SIINumeric.SII_Flocq_Bridge <> classify_flocq def
+R8282:8282 SIINumeric.SII_Flocq_Bridge <> d:58 var
+R8284:8284 SIINumeric.SII_Flocq_Bridge <> x:59 var
+R8288:8288 SIINumeric.SII_Flocq_Bridge <> s:60 var
+R8322:8327 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8296:8299 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R8295:8295 SIINumeric.SII_Flocq_Bridge <> s:60 var
+R8328:8334 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R8336:8341 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 8335:8335 <> b:61
+R8361:8379 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8342:8343 Stdlib.Lists.List <> In def
+R8348:8357 SIINumeric.SII_Flocq_Bridge <> boundaries proj
+R8359:8359 SIINumeric.SII_Flocq_Bridge <> d:58 var
+R8345:8345 SIINumeric.SII_Flocq_Bridge <> b:61 var
+R8407:8417 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8399:8401 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8380:8396 SIINumeric.SII_Flocq_Bridge <> boundary_inverted def
+R8398:8398 SIINumeric.SII_Flocq_Bridge <> b:61 var
+R8402:8406 Corelib.Init.Datatypes <> false constr
+R8449:8456 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8442:8444 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8418:8437 SIINumeric.SII_Flocq_Bridge <> in_boundary_rational def
+R8439:8439 SIINumeric.SII_Flocq_Bridge <> x:59 var
+R8441:8441 SIINumeric.SII_Flocq_Bridge <> b:61 var
+R8445:8448 Corelib.Init.Datatypes <> true constr
+R8467:8469 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8457:8464 SIINumeric.SII_Flocq_Bridge <> category proj
+R8466:8466 SIINumeric.SII_Flocq_Bridge <> b:61 var
+R8470:8470 SIINumeric.SII_Flocq_Bridge <> s:60 var
+R8516:8529 SIINumeric.SII_Flocq_Bridge <> classify_flocq def
+R8554:8566 SIINumeric.SII_Flocq_Bridge <> find_category def
+R8571:8580 SIINumeric.SII_Flocq_Bridge <> boundaries proj
+R8554:8566 SIINumeric.SII_Flocq_Bridge <> find_category def
+R8571:8580 SIINumeric.SII_Flocq_Bridge <> boundaries proj
+R8631:8651 SIINumeric.SII_Flocq_Bridge <> find_category_witness thm
+R8631:8651 SIINumeric.SII_Flocq_Bridge <> find_category_witness thm
+prf 8836:8862 <> empty_domain_produces_error
+R8880:8894 SIINumeric.SII_Flocq_Bridge <> verified_domain rec
+binder 8876:8876 <> d:62
+R8902:8910 SIINumeric.SII_Flocq_Bridge <> float_val defax
+binder 8898:8898 <> x:63
+R8933:8938 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8928:8930 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8916:8925 SIINumeric.SII_Flocq_Bridge <> boundaries proj
+R8927:8927 SIINumeric.SII_Flocq_Bridge <> d:62 var
+R8931:8932 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R8957:8959 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8939:8952 SIINumeric.SII_Flocq_Bridge <> classify_flocq def
+R8954:8954 SIINumeric.SII_Flocq_Bridge <> d:62 var
+R8956:8956 SIINumeric.SII_Flocq_Bridge <> x:63 var
+R9021:9034 SIINumeric.SII_Flocq_Bridge <> classify_flocq def

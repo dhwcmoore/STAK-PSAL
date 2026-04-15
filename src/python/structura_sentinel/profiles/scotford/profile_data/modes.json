@@ -1,0 +1,132 @@
+{
+  "version": "1.0",
+  "modes": {
+    "steady_state": {
+      "description": "Normal continuous operation at design throughput",
+      "required_relations": [
+        "feed_loop_redundancy_required",
+        "containment_integrity_required"
+      ],
+      "suppressed_rules": [],
+      "allowed_breaks": [],
+      "region_rules": {
+        "__all__": {
+          "permitted_judgements": ["SJ_Normal"],
+          "forbidden_judgements": [
+            "SJ_ContainmentRisk",
+            "SJ_CoupledEscalationRisk",
+            "SJ_NonClosableState"
+          ],
+          "require_dual_confirmation": false,
+          "auto_escalate_threshold": 5.0,
+          "note": "Steady state: only SJ_Normal is expected; containment and coupled risks always escalate"
+        },
+        "HC01-Containment": {
+          "permitted_judgements": ["SJ_Normal"],
+          "forbidden_judgements": [
+            "SJ_ContainmentRisk",
+            "SJ_CoupledEscalationRisk",
+            "SJ_NonClosableState",
+            "SJ_FullPartition"
+          ],
+          "require_dual_confirmation": false,
+          "auto_escalate_threshold": 3.0,
+          "note": "Containment zone has tighter limits in steady state"
+        }
+      }
+    },
+    "partial_load": {
+      "description": "Reduced throughput operation — ramp-down or constrained",
+      "required_relations": ["containment_integrity_required"],
+      "suppressed_rules": ["low_conversion_alarm"],
+      "allowed_breaks": ["temporary_feed_path_instability"],
+      "region_rules": {
+        "__all__": {
+          "permitted_judgements": ["SJ_Normal", "SJ_CycleLoss", "SJ_IsolationEmerging"],
+          "forbidden_judgements": ["SJ_ContainmentRisk", "SJ_CoupledEscalationRisk"],
+          "require_dual_confirmation": true,
+          "auto_escalate_threshold": 6.0,
+          "note": "Partial load: cycle loss acceptable; containment risk still forbidden"
+        }
+      }
+    },
+    "startup": {
+      "description": "Plant startup — controlled ramp from cold to operating conditions",
+      "required_relations": ["startup_ramp_coherence"],
+      "suppressed_rules": ["low_conversion_alarm", "low_flow_alarm"],
+      "allowed_breaks": ["feed_path_instability", "quench_line_instability"],
+      "region_rules": {
+        "__all__": {
+          "permitted_judgements": [
+            "SJ_Normal", "SJ_CycleLoss", "SJ_RedundancyLoss",
+            "SJ_IsolationEmerging", "SJ_PathMismatch"
+          ],
+          "forbidden_judgements": ["SJ_ContainmentRisk", "SJ_CoupledEscalationRisk"],
+          "require_dual_confirmation": true,
+          "auto_escalate_threshold": 7.0,
+          "note": "Startup: many structural transitions are expected"
+        }
+      }
+    },
+    "shutdown": {
+      "description": "Controlled shutdown — deliberate de-pressurisation and isolation",
+      "required_relations": [],
+      "suppressed_rules": [
+        "redundancy_loss_alarm",
+        "low_flow_alarm",
+        "isolation_alarm"
+      ],
+      "allowed_breaks": ["declared_isolation_edges", "feed_isolation"],
+      "region_rules": {
+        "__all__": {
+          "permitted_judgements": [
+            "SJ_Normal", "SJ_CycleLoss", "SJ_RedundancyLoss",
+            "SJ_FullPartition", "SJ_IsolationEmerging", "SJ_PathMismatch",
+            "SJ_PartialPartition"
+          ],
+          "forbidden_judgements": ["SJ_CoupledEscalationRisk"],
+          "require_dual_confirmation": true,
+          "auto_escalate_threshold": 8.0,
+          "note": "Shutdown: partitions expected; only coupled escalation is forbidden"
+        }
+      }
+    },
+    "maintenance_bypass": {
+      "description": "Declared maintenance — authorised isolation or bypass active",
+      "required_relations": [],
+      "suppressed_rules": ["redundancy_loss_alarm", "idle_flow_alarm"],
+      "allowed_breaks": ["declared_isolation_edges"],
+      "region_rules": {
+        "__all__": {
+          "permitted_judgements": [
+            "SJ_Normal", "SJ_CycleLoss", "SJ_RedundancyLoss",
+            "SJ_IsolationEmerging", "SJ_PathMismatch"
+          ],
+          "forbidden_judgements": [
+            "SJ_ContainmentRisk",
+            "SJ_CoupledEscalationRisk",
+            "SJ_NonClosableState"
+          ],
+          "require_dual_confirmation": true,
+          "auto_escalate_threshold": 7.5,
+          "note": "Maintenance bypass: isolation expected but containment risk is always forbidden"
+        }
+      }
+    },
+    "recycle_mode": {
+      "description": "Recycle operation — feed closed, internal recycle active",
+      "required_relations": [],
+      "suppressed_rules": ["low_feed_flow_alarm"],
+      "allowed_breaks": [],
+      "region_rules": {
+        "__all__": {
+          "permitted_judgements": ["SJ_Normal", "SJ_CycleLoss", "SJ_PathMismatch"],
+          "forbidden_judgements": ["SJ_ContainmentRisk", "SJ_CoupledEscalationRisk"],
+          "require_dual_confirmation": false,
+          "auto_escalate_threshold": 6.0,
+          "note": "Recycle mode: cycle changes are expected"
+        }
+      }
+    }
+  }
+}

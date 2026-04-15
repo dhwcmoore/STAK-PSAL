@@ -1,0 +1,195 @@
+DIGEST f1449a5d3c8eadaa6969c471e6f105e3
+Fstak_psal_kernel
+R24:29 Stdlib.ZArith.ZArith <> <> lib
+R31:36 Stdlib.QArith.QArith <> <> lib
+R63:71 Stdlib.Logic.Classical <> <> lib
+R98:100 Stdlib.micromega.Lia <> <> lib
+rec 132:141 <> Provenance
+proj 150:167 <> projection_version
+proj 178:186 <> threshold
+proj 204:216 <> padding_delta
+proj 230:243 <> min_confidence
+proj 256:269 <> max_time_delta
+proj 284:295 <> ledger_width
+R171:173 Corelib.Init.Datatypes <> nat ind
+R199:199 Stdlib.QArith.QArith_base <> Q rec
+R225:225 Stdlib.QArith.QArith_base <> Q rec
+R251:251 Stdlib.QArith.QArith_base <> Q rec
+R277:279 Corelib.Init.Datatypes <> nat ind
+R305:305 Stdlib.QArith.QArith_base <> Q rec
+rec 319:331 <> WitnessRecord
+proj 340:346 <> R_count
+proj 355:361 <> B_count
+proj 370:374 <> beta0
+proj 385:389 <> beta1
+proj 400:413 <> R_count_nonneg
+proj 437:450 <> B_count_nonneg
+proj 474:485 <> beta0_nonneg
+proj 509:520 <> beta1_nonneg
+proj 544:561 <> homology_soundness
+proj 602:605 <> prov
+R350:350 Corelib.Numbers.BinNums <> Z ind
+R365:365 Corelib.Numbers.BinNums <> Z ind
+R380:380 Corelib.Numbers.BinNums <> Z ind
+R395:395 Corelib.Numbers.BinNums <> Z ind
+R422:425 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R426:432 stak_psal_kernel <> R_count:9 meth
+R459:462 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R463:469 stak_psal_kernel <> B_count:10 meth
+R496:499 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R500:504 stak_psal_kernel <> beta0:11 meth
+R531:534 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R535:539 stak_psal_kernel <> beta1:12 meth
+R580:582 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R570:572 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R565:569 stak_psal_kernel <> beta1:12 meth
+R573:579 stak_psal_kernel <> R_count:9 meth
+R590:592 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R583:589 stak_psal_kernel <> B_count:10 meth
+R593:597 stak_psal_kernel <> beta0:11 meth
+R612:621 stak_psal_kernel <> Provenance rec
+def 639:648 <> admissible
+R655:667 stak_psal_kernel <> WitnessRecord rec
+binder 651:651 <> w:19
+R695:698 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R689:691 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R682:686 stak_psal_kernel <> beta0 proj
+R688:688 stak_psal_kernel <> w:19 var
+R706:708 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R699:703 stak_psal_kernel <> beta1 proj
+R705:705 stak_psal_kernel <> w:19 var
+ind 725:743 <> StructuralViolation
+constr 752:769 <> ViolatesAcyclicity
+constr 775:795 <> ViolatesConnectedness
+scheme 725:743 <> StructuralViolation_rect
+scheme 725:743 <> StructuralViolation_ind
+scheme 725:743 <> StructuralViolation_rec
+scheme 725:743 <> StructuralViolation_sind
+def 810:824 <> violation_holds
+R831:849 stak_psal_kernel <> StructuralViolation ind
+binder 827:827 <> v:22
+R857:869 stak_psal_kernel <> WitnessRecord rec
+binder 853:853 <> w:23
+R890:890 stak_psal_kernel <> v:22 var
+R901:918 stak_psal_kernel <> ViolatesAcyclicity constr
+R933:936 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R926:930 stak_psal_kernel <> beta1 proj
+R932:932 stak_psal_kernel <> w:23 var
+R945:965 stak_psal_kernel <> ViolatesConnectedness constr
+R977:980 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R970:974 stak_psal_kernel <> beta0 proj
+R976:976 stak_psal_kernel <> w:23 var
+prf 1001:1028 <> structural_negation_detected
+R1046:1058 stak_psal_kernel <> WitnessRecord rec
+binder 1042:1042 <> w:25
+R1080:1087 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1066:1067 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1068:1077 stak_psal_kernel <> admissible def
+R1079:1079 stak_psal_kernel <> w:25 var
+R1088:1094 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1118:1119 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1099:1117 stak_psal_kernel <> StructuralViolation ind
+binder 1095:1095 <> v:26
+R1120:1134 stak_psal_kernel <> violation_holds def
+R1136:1136 stak_psal_kernel <> v:26 var
+R1138:1138 stak_psal_kernel <> w:25 var
+R1177:1184 Stdlib.ZArith.BinInt Z eq_dec def
+R1187:1191 stak_psal_kernel <> beta0 proj
+R1177:1184 Stdlib.ZArith.BinInt Z eq_dec def
+R1187:1191 stak_psal_kernel <> beta0 proj
+R1241:1244 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1234:1238 stak_psal_kernel <> beta1 proj
+R1241:1244 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1234:1238 stak_psal_kernel <> beta1 proj
+R1314:1323 stak_psal_kernel <> admissible def
+R1368:1385 stak_psal_kernel <> ViolatesAcyclicity constr
+R1368:1385 stak_psal_kernel <> ViolatesAcyclicity constr
+R1399:1413 stak_psal_kernel <> violation_holds def
+R1444:1464 stak_psal_kernel <> ViolatesConnectedness constr
+R1444:1464 stak_psal_kernel <> ViolatesConnectedness constr
+R1478:1492 stak_psal_kernel <> violation_holds def
+prf 1525:1552 <> admissible_implies_connected
+R1570:1582 stak_psal_kernel <> WitnessRecord rec
+binder 1566:1566 <> w:27
+R1602:1609 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1590:1599 stak_psal_kernel <> admissible def
+R1601:1601 stak_psal_kernel <> w:27 var
+R1617:1619 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1610:1614 stak_psal_kernel <> beta0 proj
+R1616:1616 stak_psal_kernel <> w:27 var
+R1658:1667 stak_psal_kernel <> admissible def
+prf 1699:1724 <> admissible_implies_acyclic
+R1742:1754 stak_psal_kernel <> WitnessRecord rec
+binder 1738:1738 <> w:28
+R1774:1781 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1762:1771 stak_psal_kernel <> admissible def
+R1773:1773 stak_psal_kernel <> w:28 var
+R1789:1791 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1782:1786 stak_psal_kernel <> beta1 proj
+R1788:1788 stak_psal_kernel <> w:28 var
+R1830:1839 stak_psal_kernel <> admissible def
+prf 1871:1896 <> violation_acyclicity_sound
+R1914:1926 stak_psal_kernel <> WitnessRecord rec
+binder 1910:1910 <> w:29
+R1970:1977 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1934:1948 stak_psal_kernel <> violation_holds def
+R1950:1967 stak_psal_kernel <> ViolatesAcyclicity constr
+R1969:1969 stak_psal_kernel <> w:29 var
+R1985:1988 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1978:1982 stak_psal_kernel <> beta1 proj
+R1984:1984 stak_psal_kernel <> w:29 var
+R2024:2038 stak_psal_kernel <> violation_holds def
+prf 2069:2097 <> violation_connectedness_sound
+R2115:2127 stak_psal_kernel <> WitnessRecord rec
+binder 2111:2111 <> w:30
+R2174:2181 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2135:2149 stak_psal_kernel <> violation_holds def
+R2151:2171 stak_psal_kernel <> ViolatesConnectedness constr
+R2173:2173 stak_psal_kernel <> w:30 var
+R2189:2192 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R2182:2186 stak_psal_kernel <> beta0 proj
+R2188:2188 stak_psal_kernel <> w:30 var
+R2228:2242 stak_psal_kernel <> violation_holds def
+prf 2273:2312 <> admissible_excludes_acyclicity_violation
+R2330:2342 stak_psal_kernel <> WitnessRecord rec
+binder 2326:2326 <> w:31
+R2362:2369 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2350:2359 stak_psal_kernel <> admissible def
+R2361:2361 stak_psal_kernel <> w:31 var
+R2370:2371 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R2372:2386 stak_psal_kernel <> violation_holds def
+R2388:2405 stak_psal_kernel <> ViolatesAcyclicity constr
+R2407:2407 stak_psal_kernel <> w:31 var
+R2449:2458 stak_psal_kernel <> admissible def
+R2478:2492 stak_psal_kernel <> violation_holds def
+prf 2572:2614 <> admissible_excludes_connectedness_violation
+R2632:2644 stak_psal_kernel <> WitnessRecord rec
+binder 2628:2628 <> w:32
+R2664:2671 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2652:2661 stak_psal_kernel <> admissible def
+R2663:2663 stak_psal_kernel <> w:32 var
+R2672:2673 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R2674:2688 stak_psal_kernel <> violation_holds def
+R2690:2710 stak_psal_kernel <> ViolatesConnectedness constr
+R2712:2712 stak_psal_kernel <> w:32 var
+R2754:2763 stak_psal_kernel <> admissible def
+R2783:2797 stak_psal_kernel <> violation_holds def
+prf 2877:2916 <> violation_or_connectedness_or_acyclicity
+R2934:2946 stak_psal_kernel <> WitnessRecord rec
+binder 2930:2930 <> w:33
+R2968:2975 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2954:2955 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R2956:2965 stak_psal_kernel <> admissible def
+R2967:2967 stak_psal_kernel <> w:33 var
+R2990:2993 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R2983:2986 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R2976:2980 stak_psal_kernel <> beta0 proj
+R2982:2982 stak_psal_kernel <> w:33 var
+R3001:3004 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R2994:2998 stak_psal_kernel <> beta1 proj
+R3000:3000 stak_psal_kernel <> w:33 var
+R3046:3053 Stdlib.ZArith.BinInt Z eq_dec def
+R3056:3060 stak_psal_kernel <> beta0 proj
+R3046:3053 Stdlib.ZArith.BinInt Z eq_dec def
+R3056:3060 stak_psal_kernel <> beta0 proj
+R3139:3148 stak_psal_kernel <> admissible def

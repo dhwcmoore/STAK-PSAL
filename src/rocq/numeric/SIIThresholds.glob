@@ -1,0 +1,5 @@
+DIGEST 047a58606ca222bc88dc783a3b5ca10c
+FSIIThresholds
+R883:887 Stdlib.Reals.Reals <> <> lib
+R917:927 Stdlib.Reals.RIneq <> <> lib
+R957:959 Stdlib.micromega.Lra <> <> lib

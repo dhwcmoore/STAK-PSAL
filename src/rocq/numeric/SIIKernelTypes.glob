@@ -1,0 +1,49 @@
+DIGEST 98116ee6f63e7b469041c2ed1b013feb
+FSIIKernelTypes
+R690:694 Stdlib.Reals.Reals <> <> lib
+rec 1123:1131 <> SIIInputs
+proj 1157:1162 <> strain
+proj 1185:1199 <> strain_velocity
+proj 1213:1228 <> rupture_tendency
+proj 1241:1253 <> topology_loss
+proj 1269:1284 <> propagation_risk
+proj 1297:1309 <> memory_burden
+proj 1325:1344 <> persistence_tendency
+R1180:1180 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1208:1208 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1236:1236 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1264:1264 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1292:1292 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1320:1320 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1348:1348 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+rec 1707:1716 <> SIIWeights
+proj 1743:1750 <> w_strain
+proj 1773:1789 <> w_strain_velocity
+proj 1803:1820 <> w_rupture_tendency
+proj 1833:1847 <> w_topology_loss
+proj 1863:1880 <> w_propagation_risk
+proj 1893:1907 <> w_memory_burden
+proj 1923:1944 <> w_persistence_tendency
+R1768:1768 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1798:1798 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1828:1828 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1858:1858 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1888:1888 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1918:1918 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1948:1948 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+rec 2315:2324 <> Thresholds
+proj 2354:2362 <> tau_watch
+proj 2374:2381 <> tau_high
+proj 2394:2405 <> tau_critical
+R2369:2369 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R2389:2389 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R2409:2409 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+ind 2625:2637 <> warning_level
+constr 2653:2659 <> Nominal
+constr 2665:2669 <> Watch
+constr 2675:2678 <> High
+constr 2684:2691 <> Critical
+scheme 2625:2637 <> warning_level_rect
+scheme 2625:2637 <> warning_level_ind
+scheme 2625:2637 <> warning_level_rec
+scheme 2625:2637 <> warning_level_sind

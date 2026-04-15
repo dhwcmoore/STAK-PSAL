@@ -1,0 +1,57 @@
+(library
+ (name stak_psal_kernel)
+ (wrapped false)
+ (modules
+  stak_psal_kernel_types
+  stak_psal_kernel_ingest)
+ (libraries yojson))
+
+(library
+ (name beep_bridge_core)
+ (wrapped false)
+ (modules
+  signal_bridge_types
+  signal_bridge_ingest
+  signal_bridge_mapping
+  beep_bridge_types
+  beep_bridge_ingest
+  beep_bridge_mapping)
+ (libraries yojson))
+
+(executable
+ (name structural_judgement)
+ (modules structural_judgement))
+
+(executable
+ (name test_signal_bridge)
+ (modules test_signal_bridge)
+ (libraries beep_bridge_core yojson))
+
+(executable
+ (name run_structural_audit)
+ (modules run_structural_audit)
+ (libraries beep_bridge_core yojson))
+
+(executable
+ (name test_canonical)
+ (modules test_canonical)
+ (libraries beep_bridge_core yojson))
+
+(executable
+ (name sii_smoke_test)
+ (modules sii_smoke_test)
+ (libraries sii_numeric))
+
+(executable
+ (name witness_gate)
+ (modules witness_gate)
+ (libraries stak_psal_kernel yojson))
+
+(executable
+ (name test_stak_psal_kernel_ingest)
+ (modules test_stak_psal_kernel_ingest)
+ (libraries stak_psal_kernel yojson))
+
+(rule
+ (alias runtest)
+ (action (run ./test_stak_psal_kernel_ingest.exe)))

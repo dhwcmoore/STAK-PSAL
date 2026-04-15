@@ -1,0 +1,1492 @@
+{
+  "metadata": {
+    "dataset": "tep",
+    "source_file": "validation/tep/datasets/real/real_idv6_test.csv",
+    "row_count": 960,
+    "fault_id": 6,
+    "fault_onset_index": 160,
+    "operating_mode": 1
+  },
+  "timeseries": [
+    {
+      "window_start": 0,
+      "window_end": 39,
+      "window_mid": 19,
+      "beta_0": 2,
+      "beta_1": 157,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 5,
+      "window_end": 44,
+      "window_mid": 24,
+      "beta_0": 2,
+      "beta_1": 144,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 10,
+      "window_end": 49,
+      "window_mid": 29,
+      "beta_0": 2,
+      "beta_1": 130,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 15,
+      "window_end": 54,
+      "window_mid": 34,
+      "beta_0": 2,
+      "beta_1": 130,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 20,
+      "window_end": 59,
+      "window_mid": 39,
+      "beta_0": 3,
+      "beta_1": 138,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 25,
+      "window_end": 64,
+      "window_mid": 44,
+      "beta_0": 3,
+      "beta_1": 152,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 30,
+      "window_end": 69,
+      "window_mid": 49,
+      "beta_0": 3,
+      "beta_1": 167,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 35,
+      "window_end": 74,
+      "window_mid": 54,
+      "beta_0": 3,
+      "beta_1": 211,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 40,
+      "window_end": 79,
+      "window_mid": 59,
+      "beta_0": 3,
+      "beta_1": 202,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 45,
+      "window_end": 84,
+      "window_mid": 64,
+      "beta_0": 4,
+      "beta_1": 204,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 50,
+      "window_end": 89,
+      "window_mid": 69,
+      "beta_0": 3,
+      "beta_1": 222,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 55,
+      "window_end": 94,
+      "window_mid": 74,
+      "beta_0": 1,
+      "beta_1": 226,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 60,
+      "window_end": 99,
+      "window_mid": 79,
+      "beta_0": 1,
+      "beta_1": 244,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 65,
+      "window_end": 104,
+      "window_mid": 84,
+      "beta_0": 1,
+      "beta_1": 225,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 70,
+      "window_end": 109,
+      "window_mid": 89,
+      "beta_0": 2,
+      "beta_1": 206,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 75,
+      "window_end": 114,
+      "window_mid": 94,
+      "beta_0": 2,
+      "beta_1": 214,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 80,
+      "window_end": 119,
+      "window_mid": 99,
+      "beta_0": 2,
+      "beta_1": 223,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 85,
+      "window_end": 124,
+      "window_mid": 104,
+      "beta_0": 2,
+      "beta_1": 205,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 90,
+      "window_end": 129,
+      "window_mid": 109,
+      "beta_0": 3,
+      "beta_1": 203,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 95,
+      "window_end": 134,
+      "window_mid": 114,
+      "beta_0": 3,
+      "beta_1": 216,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 100,
+      "window_end": 139,
+      "window_mid": 119,
+      "beta_0": 3,
+      "beta_1": 189,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 105,
+      "window_end": 144,
+      "window_mid": 124,
+      "beta_0": 4,
+      "beta_1": 202,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 110,
+      "window_end": 149,
+      "window_mid": 129,
+      "beta_0": 3,
+      "beta_1": 209,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 115,
+      "window_end": 154,
+      "window_mid": 134,
+      "beta_0": 2,
+      "beta_1": 191,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 120,
+      "window_end": 159,
+      "window_mid": 139,
+      "beta_0": 2,
+      "beta_1": 168,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 125,
+      "window_end": 164,
+      "window_mid": 144,
+      "beta_0": 3,
+      "beta_1": 166,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 130,
+      "window_end": 169,
+      "window_mid": 149,
+      "beta_0": 2,
+      "beta_1": 191,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 135,
+      "window_end": 174,
+      "window_mid": 154,
+      "beta_0": 4,
+      "beta_1": 181,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 140,
+      "window_end": 179,
+      "window_mid": 159,
+      "beta_0": 4,
+      "beta_1": 151,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 145,
+      "window_end": 184,
+      "window_mid": 164,
+      "beta_0": 3,
+      "beta_1": 155,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 150,
+      "window_end": 189,
+      "window_mid": 169,
+      "beta_0": 2,
+      "beta_1": 129,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 155,
+      "window_end": 194,
+      "window_mid": 174,
+      "beta_0": 2,
+      "beta_1": 106,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 160,
+      "window_end": 199,
+      "window_mid": 179,
+      "beta_0": 2,
+      "beta_1": 91,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 165,
+      "window_end": 204,
+      "window_mid": 184,
+      "beta_0": 2,
+      "beta_1": 106,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 170,
+      "window_end": 209,
+      "window_mid": 189,
+      "beta_0": 3,
+      "beta_1": 83,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 175,
+      "window_end": 214,
+      "window_mid": 194,
+      "beta_0": 1,
+      "beta_1": 79,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 180,
+      "window_end": 219,
+      "window_mid": 199,
+      "beta_0": 3,
+      "beta_1": 64,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 185,
+      "window_end": 224,
+      "window_mid": 204,
+      "beta_0": 4,
+      "beta_1": 50,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 190,
+      "window_end": 229,
+      "window_mid": 209,
+      "beta_0": 4,
+      "beta_1": 35,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 195,
+      "window_end": 234,
+      "window_mid": 214,
+      "beta_0": 3,
+      "beta_1": 34,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 200,
+      "window_end": 239,
+      "window_mid": 219,
+      "beta_0": 3,
+      "beta_1": 47,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 205,
+      "window_end": 244,
+      "window_mid": 224,
+      "beta_0": 4,
+      "beta_1": 50,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 210,
+      "window_end": 249,
+      "window_mid": 229,
+      "beta_0": 4,
+      "beta_1": 52,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 215,
+      "window_end": 254,
+      "window_mid": 234,
+      "beta_0": 3,
+      "beta_1": 52,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 220,
+      "window_end": 259,
+      "window_mid": 239,
+      "beta_0": 5,
+      "beta_1": 52,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 225,
+      "window_end": 264,
+      "window_mid": 244,
+      "beta_0": 4,
+      "beta_1": 50,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 230,
+      "window_end": 269,
+      "window_mid": 249,
+      "beta_0": 3,
+      "beta_1": 40,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 235,
+      "window_end": 274,
+      "window_mid": 254,
+      "beta_0": 3,
+      "beta_1": 39,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 240,
+      "window_end": 279,
+      "window_mid": 259,
+      "beta_0": 3,
+      "beta_1": 40,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 245,
+      "window_end": 284,
+      "window_mid": 264,
+      "beta_0": 1,
+      "beta_1": 59,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 250,
+      "window_end": 289,
+      "window_mid": 269,
+      "beta_0": 1,
+      "beta_1": 97,
+      "sj_label": "SJ_SHIFT"
+    },
+    {
+      "window_start": 255,
+      "window_end": 294,
+      "window_mid": 274,
+      "beta_0": 1,
+      "beta_1": 162,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 260,
+      "window_end": 299,
+      "window_mid": 279,
+      "beta_0": 1,
+      "beta_1": 247,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 265,
+      "window_end": 304,
+      "window_mid": 284,
+      "beta_0": 3,
+      "beta_1": 358,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 270,
+      "window_end": 309,
+      "window_mid": 289,
+      "beta_0": 7,
+      "beta_1": 466,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 275,
+      "window_end": 314,
+      "window_mid": 294,
+      "beta_0": 4,
+      "beta_1": 630,
+      "sj_label": "SJ_SAFE"
+    },
+    {
+      "window_start": 280,
+      "window_end": 319,
+      "window_mid": 299,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 285,
+      "window_end": 324,
+      "window_mid": 304,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 290,
+      "window_end": 329,
+      "window_mid": 309,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 295,
+      "window_end": 334,
+      "window_mid": 314,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 300,
+      "window_end": 339,
+      "window_mid": 319,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 305,
+      "window_end": 344,
+      "window_mid": 324,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 310,
+      "window_end": 349,
+      "window_mid": 329,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 315,
+      "window_end": 354,
+      "window_mid": 334,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 320,
+      "window_end": 359,
+      "window_mid": 339,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 325,
+      "window_end": 364,
+      "window_mid": 344,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 330,
+      "window_end": 369,
+      "window_mid": 349,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 335,
+      "window_end": 374,
+      "window_mid": 354,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 340,
+      "window_end": 379,
+      "window_mid": 359,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 345,
+      "window_end": 384,
+      "window_mid": 364,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 350,
+      "window_end": 389,
+      "window_mid": 369,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 355,
+      "window_end": 394,
+      "window_mid": 374,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 360,
+      "window_end": 399,
+      "window_mid": 379,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 365,
+      "window_end": 404,
+      "window_mid": 384,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 370,
+      "window_end": 409,
+      "window_mid": 389,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 375,
+      "window_end": 414,
+      "window_mid": 394,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 380,
+      "window_end": 419,
+      "window_mid": 399,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 385,
+      "window_end": 424,
+      "window_mid": 404,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 390,
+      "window_end": 429,
+      "window_mid": 409,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 395,
+      "window_end": 434,
+      "window_mid": 414,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 400,
+      "window_end": 439,
+      "window_mid": 419,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 405,
+      "window_end": 444,
+      "window_mid": 424,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 410,
+      "window_end": 449,
+      "window_mid": 429,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 415,
+      "window_end": 454,
+      "window_mid": 434,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 420,
+      "window_end": 459,
+      "window_mid": 439,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 425,
+      "window_end": 464,
+      "window_mid": 444,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 430,
+      "window_end": 469,
+      "window_mid": 449,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 435,
+      "window_end": 474,
+      "window_mid": 454,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 440,
+      "window_end": 479,
+      "window_mid": 459,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 445,
+      "window_end": 484,
+      "window_mid": 464,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 450,
+      "window_end": 489,
+      "window_mid": 469,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 455,
+      "window_end": 494,
+      "window_mid": 474,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 460,
+      "window_end": 499,
+      "window_mid": 479,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 465,
+      "window_end": 504,
+      "window_mid": 484,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 470,
+      "window_end": 509,
+      "window_mid": 489,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 475,
+      "window_end": 514,
+      "window_mid": 494,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 480,
+      "window_end": 519,
+      "window_mid": 499,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 485,
+      "window_end": 524,
+      "window_mid": 504,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 490,
+      "window_end": 529,
+      "window_mid": 509,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 495,
+      "window_end": 534,
+      "window_mid": 514,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 500,
+      "window_end": 539,
+      "window_mid": 519,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 505,
+      "window_end": 544,
+      "window_mid": 524,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 510,
+      "window_end": 549,
+      "window_mid": 529,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 515,
+      "window_end": 554,
+      "window_mid": 534,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 520,
+      "window_end": 559,
+      "window_mid": 539,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 525,
+      "window_end": 564,
+      "window_mid": 544,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 530,
+      "window_end": 569,
+      "window_mid": 549,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 535,
+      "window_end": 574,
+      "window_mid": 554,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 540,
+      "window_end": 579,
+      "window_mid": 559,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 545,
+      "window_end": 584,
+      "window_mid": 564,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 550,
+      "window_end": 589,
+      "window_mid": 569,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 555,
+      "window_end": 594,
+      "window_mid": 574,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 560,
+      "window_end": 599,
+      "window_mid": 579,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 565,
+      "window_end": 604,
+      "window_mid": 584,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 570,
+      "window_end": 609,
+      "window_mid": 589,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 575,
+      "window_end": 614,
+      "window_mid": 594,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 580,
+      "window_end": 619,
+      "window_mid": 599,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 585,
+      "window_end": 624,
+      "window_mid": 604,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 590,
+      "window_end": 629,
+      "window_mid": 609,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 595,
+      "window_end": 634,
+      "window_mid": 614,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 600,
+      "window_end": 639,
+      "window_mid": 619,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 605,
+      "window_end": 644,
+      "window_mid": 624,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 610,
+      "window_end": 649,
+      "window_mid": 629,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 615,
+      "window_end": 654,
+      "window_mid": 634,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 620,
+      "window_end": 659,
+      "window_mid": 639,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 625,
+      "window_end": 664,
+      "window_mid": 644,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 630,
+      "window_end": 669,
+      "window_mid": 649,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 635,
+      "window_end": 674,
+      "window_mid": 654,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 640,
+      "window_end": 679,
+      "window_mid": 659,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 645,
+      "window_end": 684,
+      "window_mid": 664,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 650,
+      "window_end": 689,
+      "window_mid": 669,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 655,
+      "window_end": 694,
+      "window_mid": 674,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 660,
+      "window_end": 699,
+      "window_mid": 679,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 665,
+      "window_end": 704,
+      "window_mid": 684,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 670,
+      "window_end": 709,
+      "window_mid": 689,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 675,
+      "window_end": 714,
+      "window_mid": 694,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 680,
+      "window_end": 719,
+      "window_mid": 699,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 685,
+      "window_end": 724,
+      "window_mid": 704,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 690,
+      "window_end": 729,
+      "window_mid": 709,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 695,
+      "window_end": 734,
+      "window_mid": 714,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 700,
+      "window_end": 739,
+      "window_mid": 719,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 705,
+      "window_end": 744,
+      "window_mid": 724,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 710,
+      "window_end": 749,
+      "window_mid": 729,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 715,
+      "window_end": 754,
+      "window_mid": 734,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 720,
+      "window_end": 759,
+      "window_mid": 739,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 725,
+      "window_end": 764,
+      "window_mid": 744,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 730,
+      "window_end": 769,
+      "window_mid": 749,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 735,
+      "window_end": 774,
+      "window_mid": 754,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 740,
+      "window_end": 779,
+      "window_mid": 759,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 745,
+      "window_end": 784,
+      "window_mid": 764,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 750,
+      "window_end": 789,
+      "window_mid": 769,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 755,
+      "window_end": 794,
+      "window_mid": 774,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 760,
+      "window_end": 799,
+      "window_mid": 779,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 765,
+      "window_end": 804,
+      "window_mid": 784,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 770,
+      "window_end": 809,
+      "window_mid": 789,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 775,
+      "window_end": 814,
+      "window_mid": 794,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 780,
+      "window_end": 819,
+      "window_mid": 799,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 785,
+      "window_end": 824,
+      "window_mid": 804,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 790,
+      "window_end": 829,
+      "window_mid": 809,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 795,
+      "window_end": 834,
+      "window_mid": 814,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 800,
+      "window_end": 839,
+      "window_mid": 819,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 805,
+      "window_end": 844,
+      "window_mid": 824,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 810,
+      "window_end": 849,
+      "window_mid": 829,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 815,
+      "window_end": 854,
+      "window_mid": 834,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 820,
+      "window_end": 859,
+      "window_mid": 839,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 825,
+      "window_end": 864,
+      "window_mid": 844,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 830,
+      "window_end": 869,
+      "window_mid": 849,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 835,
+      "window_end": 874,
+      "window_mid": 854,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 840,
+      "window_end": 879,
+      "window_mid": 859,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 845,
+      "window_end": 884,
+      "window_mid": 864,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 850,
+      "window_end": 889,
+      "window_mid": 869,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 855,
+      "window_end": 894,
+      "window_mid": 874,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 860,
+      "window_end": 899,
+      "window_mid": 879,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 865,
+      "window_end": 904,
+      "window_mid": 884,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 870,
+      "window_end": 909,
+      "window_mid": 889,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 875,
+      "window_end": 914,
+      "window_mid": 894,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 880,
+      "window_end": 919,
+      "window_mid": 899,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 885,
+      "window_end": 924,
+      "window_mid": 904,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 890,
+      "window_end": 929,
+      "window_mid": 909,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 895,
+      "window_end": 934,
+      "window_mid": 914,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 900,
+      "window_end": 939,
+      "window_mid": 919,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 905,
+      "window_end": 944,
+      "window_mid": 924,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 910,
+      "window_end": 949,
+      "window_mid": 929,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 915,
+      "window_end": 954,
+      "window_mid": 934,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    },
+    {
+      "window_start": 920,
+      "window_end": 959,
+      "window_mid": 939,
+      "beta_0": 1,
+      "beta_1": 741,
+      "sj_label": "SJ_RUPTURE"
+    }
+  ]
+}

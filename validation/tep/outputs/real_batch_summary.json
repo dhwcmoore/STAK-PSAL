@@ -1,0 +1,132 @@
+{
+  "params": {
+    "window_size": 40,
+    "stride": 5,
+    "epsilon": 0.0,
+    "manifest": "validation/tep/configs/tep_real_manifest.json"
+  },
+  "total_runs": 5,
+  "successful_runs": 5,
+  "failed_runs": 0,
+  "sj_counts": {
+    "SJ_SAFE": 2,
+    "SJ_SHIFT": 2,
+    "SJ_RUPTURE": 1
+  },
+  "by_fault": {
+    "IDV0": [
+      "SJ_SAFE"
+    ],
+    "IDV1": [
+      "SJ_SHIFT"
+    ],
+    "IDV2": [
+      "SJ_SAFE",
+      "SJ_SHIFT"
+    ],
+    "IDV6": [
+      "SJ_RUPTURE"
+    ]
+  },
+  "by_mode": {
+    "Mode1": [
+      "SJ_RUPTURE",
+      "SJ_SAFE",
+      "SJ_SAFE",
+      "SJ_SHIFT",
+      "SJ_SHIFT"
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "real_idv0_test",
+      "fault_id": "IDV0",
+      "operating_mode": "Mode1",
+      "fault_onset_index": null,
+      "notes": "Real TEP data. Rieth 2017 benchmark. IDV0 nominal \u2014 no fault introduced. Onset marker not applicable.",
+      "row_count": 960,
+      "resolved_signal_count": 11,
+      "median_beta_1_baseline": 114.0,
+      "median_beta_1_post_onset": 114.0,
+      "first_shift_window_mid": 139,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": null,
+      "final_sj": "SJ_SAFE",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "real_idv2_train",
+      "fault_id": "IDV2",
+      "operating_mode": "Mode1",
+      "fault_onset_index": null,
+      "notes": "Real TEP data. Rieth 2017 benchmark. Training file \u2014 nominal throughout.",
+      "row_count": 480,
+      "resolved_signal_count": 11,
+      "median_beta_1_baseline": 151.0,
+      "median_beta_1_post_onset": null,
+      "first_shift_window_mid": 59,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": null,
+      "final_sj": "SJ_SAFE",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "real_idv2_test",
+      "fault_id": "IDV2",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 160,
+      "notes": "Real TEP data. Rieth 2017 benchmark. Test file \u2014 fault onset t=160.",
+      "row_count": 960,
+      "resolved_signal_count": 11,
+      "median_beta_1_baseline": 111.0,
+      "median_beta_1_post_onset": 109.0,
+      "first_shift_window_mid": 79,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": 81,
+      "final_sj": "SJ_SHIFT",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "real_idv1_test",
+      "fault_id": "IDV1",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 160,
+      "notes": "Real TEP data. Rieth 2017 benchmark. IDV1: A/C feed ratio step. Stoichiometric imbalance \u2014 direct reactor pressure and temperature perturbation. Controller cannot fully suppress.",
+      "row_count": 960,
+      "resolved_signal_count": 11,
+      "median_beta_1_baseline": 190.0,
+      "median_beta_1_post_onset": 148.5,
+      "first_shift_window_mid": 29,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": 131,
+      "final_sj": "SJ_SHIFT",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "real_idv6_test",
+      "fault_id": "IDV6",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 160,
+      "notes": "Real TEP data. Rieth 2017 benchmark. IDV6: A feed loss (step to zero). Mass balance fault \u2014 large recycle and reactor perturbation.",
+      "row_count": 960,
+      "resolved_signal_count": 11,
+      "median_beta_1_baseline": 203.0,
+      "median_beta_1_post_onset": 741.0,
+      "first_shift_window_mid": 24,
+      "first_rupture_window_mid": 299,
+      "warning_lead_vs_onset": 136,
+      "final_sj": "SJ_RUPTURE",
+      "max_sj_seen": "SJ_RUPTURE",
+      "status": "ok",
+      "error": null
+    }
+  ]
+}

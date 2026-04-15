@@ -1,0 +1,24 @@
+{
+  "dataset": "tep",
+  "bridge_version": "v2",
+  "row_count": 960,
+  "fault_id": 6,
+  "fault_onset_index": 160,
+  "operating_mode": 1,
+  "resolved_signal_count": 11,
+  "loop_count": 1,
+  "structural_judgement": "SJ_RUPTURE",
+  "homology_summary": {
+    "window_count": 185,
+    "baseline_window_count": 25,
+    "post_onset_window_count": 160,
+    "median_beta_0_all": 1.0,
+    "median_beta_1_all": 741.0,
+    "median_beta_0_baseline": 2.0,
+    "median_beta_1_baseline": 203.0,
+    "median_beta_0_post_onset": 1.0,
+    "median_beta_1_post_onset": 741.0,
+    "first_beta_1_zero_window_start": null
+  },
+  "status": "ok"
+}

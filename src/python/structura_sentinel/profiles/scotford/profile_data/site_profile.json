@@ -1,0 +1,27 @@
+{
+  "site_id": "scotford",
+  "site_name": "Shell Scotford Complex",
+  "site_description": "Scotford Upgrader — Alberta, Canada",
+  "profile_version": "scotford_profile_0.4",
+  "ruleset_version": "industrial_rules_0.6",
+  "topology_model_version": "scotford_topo_0.4",
+  "default_mode": "steady_state",
+  "units": [
+    "upgrader",
+    "hydrotreater",
+    "utilities",
+    "offsites"
+  ],
+  "engine": {
+    "process_coherence_enabled": true,
+    "memory_kernel": "ewma",
+    "memory_kernel_alpha": 0.2,
+    "default_threshold_set": "scotford_main",
+    "coherence_weights": {
+      "topological": 0.40,
+      "physical":    0.25,
+      "historical":  0.20,
+      "mode":        0.15
+    }
+  }
+}

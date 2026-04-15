@@ -1,0 +1,18 @@
+-Q . ""
+-arg -w
+-arg -deprecated-missing-stdlib
+audit_coverage_contract.v
+risk_escalation_contract.v
+runtime_layer.v
+rupture_contract.v
+scenA_artefact_extraction.v
+scenA_artefact_faithfulness.v
+scenA_canonical_edges.v
+scenA_ocaml_bridge.v
+scenA_runtime_adjacency_bridge.v
+scenA_runtime_discharge.v
+signal_bridge_kernel.v
+stak_psal_kernel.v
+structural_instability_index.v
+structural_judgement_contract.v
+temporal_memory_layer.v

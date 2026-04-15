@@ -1,0 +1,9 @@
+DIGEST e92482199434e1ab37bf698046bc77b7
+FSIIClassification
+R1548:1552 Stdlib.Reals.Reals <> <> lib
+R1582:1586 Stdlib.Reals.RIneq <> <> lib
+R1616:1625 Stdlib.Reals.Rbasic_fun <> <> lib
+R1655:1657 Stdlib.micromega.Lra <> <> lib
+R1687:1692 Stdlib.Setoids.Setoid <> <> lib
+R1694:1702 Stdlib.Classes.Morphisms <> <> lib
+R1732:1745 Stdlib.Logic.Classical_Prop <> <> lib

@@ -1,0 +1,7 @@
+run_id,fault_id,operating_mode,fault_onset_index,row_count,resolved_signal_count,median_beta_1_baseline,median_beta_1_post_onset,first_shift_window_mid,first_rupture_window_mid,warning_lead_vs_onset,final_sj,max_sj_seen,status,error,notes
+mode1_idv0_nominal,IDV0,Mode1,,200,9,162.0,,29,,,SJ_SAFE,SJ_SHIFT,ok,,Nominal run — no fault. Expected: SJ_SAFE throughout.
+mode1_idv2_moderate,IDV2,Mode1,160,200,9,164.0,72.0,29,,131,SJ_SHIFT,SJ_SHIFT,ok,,"Inert buildup, moderate drift. Expected: SJ_SHIFT, no rupture."
+mode1_idv2_hard,IDV2,Mode1,120,200,9,194.0,52.5,34,,86,SJ_RUPTURE,SJ_SHIFT,ok,,"Inert buildup, steep drift. Expected: SJ_RUPTURE."
+mode1_idv1_step,IDV1,Mode1,140,200,9,171.0,126.0,124,,16,SJ_SHIFT,SJ_SHIFT,ok,,A/C feed ratio step change. Expected: abrupt SJ_SHIFT or SJ_RUPTURE.
+mode1_idv13_drift,IDV13,Mode1,80,200,9,163.0,123.5,64,,16,SJ_SHIFT,SJ_SHIFT,ok,,"Slow reactor temperature drift. Expected: late SJ_SHIFT, tests detection lead."
+mode1_idv6_step,IDV6,Mode1,150,200,9,189.0,111.0,29,,121,SJ_SHIFT,SJ_SHIFT,ok,,"A-feed step — reactor pressure drop, recycle spike. Expected: SJ_SHIFT."

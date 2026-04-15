@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "concrescence": {
+    "weights": {
+      "topological": 0.30,
+      "physical": 0.30,
+      "historical": 0.25,
+      "mode": 0.15
+    },
+    "gamma": 0.7,
+    "criticality_adjustment": true,
+    "criticality_boost": {
+      "A+": 0.10,
+      "A":  0.05,
+      "B":  0.0,
+      "C":  0.0
+    },
+    "thresholds": {
+      "concrescence_warning": 0.65,
+      "strain_warning": 0.35,
+      "strain_critical": 0.60
+    }
+  },
+  "rupture_tendency": {
+    "a": 0.6,
+    "b": 0.3,
+    "c": 0.1,
+    "description": "σ(a·Strain + b·ΔStrain + c·Crit). a=strain_magnitude, b=strain_velocity, c=criticality_bias"
+  },
+  "fractional_memory": {
+    "gamma": 0.7,
+    "epsilon": 1e-6,
+    "min_history_len": 2,
+    "description": "Power-law kernel K(Δt) = (Δt + ε)^(-γ). Older events decay sub-exponentially."
+  },
+  "ewma_fallback": {
+    "alpha": 0.2,
+    "description": "EWMA alpha used if fractional memory history is too short (< min_history_len samples)"
+  },
+  "process_coherence_legacy": {
+    "weights": {
+      "topological": 0.35,
+      "physical": 0.30,
+      "historical": 0.20,
+      "mode": 0.15
+    },
+    "description": "Weights used by the additive process_coherence fallback (kept for compatibility)"
+  },
+  "classifier": {
+    "topological_warning": 0.70,
+    "topological_critical": 0.50,
+    "physical_warning": 0.70,
+    "temporal_warning": 0.65,
+    "mode_warning": 0.60,
+    "strain_warning": 0.35,
+    "strain_critical": 0.60,
+    "concrescence_warning": 0.65,
+    "memory_strain_sustained": 0.45
+  },
+  "history": {
+    "max_len": 200,
+    "keys": ["topological", "physical", "historical", "mode", "concrescence", "strain"],
+    "description": "Per-region history store: one deque per key, max_len entries each"
+  }
+}

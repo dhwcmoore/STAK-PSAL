@@ -1,0 +1,14 @@
+{
+  "R_count": 4,
+  "B_count": 2,
+  "beta0": 1,
+  "beta1": 0,
+  "prov": {
+    "projection_version": 1,
+    "threshold": "3/5",
+    "padding_delta": "1/20",
+    "min_confidence": "7/10",
+    "max_time_delta": 12,
+    "ledger_width": "5/2"
+  }
+}

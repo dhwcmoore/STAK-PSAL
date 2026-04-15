@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "regions": {
+    "HC01-FeedLoop": {
+      "criticality_weight": 0.95,
+      "escalation_class": "A",
+      "consequence_area": "UPGRADER"
+    },
+    "HC01-RecycleLoop": {
+      "criticality_weight": 0.85,
+      "escalation_class": "A",
+      "consequence_area": "UPGRADER"
+    },
+    "HC01-Containment": {
+      "criticality_weight": 1.00,
+      "escalation_class": "A+",
+      "consequence_area": "UPGRADER"
+    },
+    "HC01-HighPressure": {
+      "criticality_weight": 1.00,
+      "escalation_class": "A+",
+      "consequence_area": "UPGRADER"
+    },
+    "HT01-FeedLoop": {
+      "criticality_weight": 0.75,
+      "escalation_class": "B",
+      "consequence_area": "HYDROTREATER"
+    }
+  },
+  "escalation_classes": {
+    "A+": {"label": "Safety-critical — immediate escalation mandatory"},
+    "A":  {"label": "High consequence — operator review required"},
+    "B":  {"label": "Moderate consequence — engineering review"},
+    "C":  {"label": "Low consequence — monitor and log"}
+  }
+}

@@ -1,0 +1,701 @@
+DIGEST d7178963a63fd1c0f947171a478b5dc5
+Fstructural_instability_index
+R2030:2044 Coq.Reals.Reals <> <> lib
+R2062:2083 Coq.Reals.ROrderedType <> <> lib
+R2101:2120 Coq.Reals.Rbasic_fun <> <> lib
+R2138:2152 Coq.Reals.RIneq <> <> lib
+R2170:2182 Coq.Bool.Bool <> <> lib
+R2200:2202 Coq.micromega.Lra <> <> lib
+ax 2471:2474 <> Time
+ax 2549:2554 <> strain
+R2575:2578 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2571:2574 structural_instability_index <> Time defax
+R2579:2579 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+ax 2592:2606 <> strain_velocity
+R2618:2621 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2614:2617 structural_instability_index <> Time defax
+R2622:2622 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+ax 2635:2650 <> rupture_tendency
+R2661:2664 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2657:2660 structural_instability_index <> Time defax
+R2665:2665 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+ax 2678:2690 <> topology_loss
+R2704:2707 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2700:2703 structural_instability_index <> Time defax
+R2708:2708 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+ax 2721:2736 <> propagation_risk
+R2747:2750 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2743:2746 structural_instability_index <> Time defax
+R2751:2751 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+ax 2764:2776 <> memory_burden
+R2790:2793 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2786:2789 structural_instability_index <> Time defax
+R2794:2794 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+ax 2807:2826 <> persistence_tendency
+R2834:2837 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2830:2833 structural_instability_index <> Time defax
+R2838:2838 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+rec 3059:3068 <> SIIWeights
+proj 3095:3102 <> w_strain
+proj 3124:3140 <> w_strain_velocity
+proj 3153:3170 <> w_rupture_tendency
+proj 3182:3196 <> w_topology_loss
+proj 3211:3228 <> w_propagation_risk
+proj 3240:3254 <> w_memory_burden
+proj 3269:3290 <> w_persistence_tendency
+R3119:3119 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3148:3148 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3177:3177 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3206:3206 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3235:3235 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3264:3264 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3294:3294 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+rec 3344:3360 <> SIIWeights_nonneg
+proj 3411:3421 <> w_strain_nn
+proj 3457:3476 <> w_strain_velocity_nn
+proj 3512:3532 <> w_rupture_tendency_nn
+proj 3568:3585 <> w_topology_loss_nn
+proj 3621:3641 <> w_propagation_risk_nn
+proj 3677:3694 <> w_memory_burden_nn
+proj 3730:3754 <> w_persistence_tendency_nn
+R3367:3376 structural_instability_index <> SIIWeights rec
+binder 3363:3363 <> W:17
+R3439:3442 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3443:3450 structural_instability_index <> w_strain proj
+R3452:3452 structural_instability_index <> W:17 var
+R3485:3488 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3489:3505 structural_instability_index <> w_strain_velocity proj
+R3507:3507 structural_instability_index <> W:17 var
+R3540:3543 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3544:3561 structural_instability_index <> w_rupture_tendency proj
+R3563:3563 structural_instability_index <> W:17 var
+R3596:3599 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3600:3614 structural_instability_index <> w_topology_loss proj
+R3616:3616 structural_instability_index <> W:17 var
+R3649:3652 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3653:3670 structural_instability_index <> w_propagation_risk proj
+R3672:3672 structural_instability_index <> W:17 var
+R3705:3708 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3709:3723 structural_instability_index <> w_memory_burden proj
+R3725:3725 structural_instability_index <> W:17 var
+R3759:3762 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3763:3784 structural_instability_index <> w_persistence_tendency proj
+R3786:3786 structural_instability_index <> W:17 var
+def 3994:3996 <> SII
+R4003:4012 structural_instability_index <> SIIWeights rec
+binder 3999:3999 <> W:26
+R4020:4023 structural_instability_index <> Time defax
+binder 4016:4016 <> t:27
+R4028:4028 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R4307:4311 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R4261:4265 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R4212:4216 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R4166:4170 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R4117:4121 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R4069:4073 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R4045:4060 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4035:4042 structural_instability_index <> w_strain proj
+R4044:4044 structural_instability_index <> W:26 var
+R4061:4066 structural_instability_index <> strain defax
+R4068:4068 structural_instability_index <> t:27 var
+R4093:4099 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4074:4090 structural_instability_index <> w_strain_velocity proj
+R4092:4092 structural_instability_index <> W:26 var
+R4100:4114 structural_instability_index <> strain_velocity defax
+R4116:4116 structural_instability_index <> t:27 var
+R4142:4147 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4122:4139 structural_instability_index <> w_rupture_tendency proj
+R4141:4141 structural_instability_index <> W:26 var
+R4148:4163 structural_instability_index <> rupture_tendency defax
+R4165:4165 structural_instability_index <> t:27 var
+R4188:4196 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4171:4185 structural_instability_index <> w_topology_loss proj
+R4187:4187 structural_instability_index <> W:26 var
+R4197:4209 structural_instability_index <> topology_loss defax
+R4211:4211 structural_instability_index <> t:27 var
+R4237:4242 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4217:4234 structural_instability_index <> w_propagation_risk proj
+R4236:4236 structural_instability_index <> W:26 var
+R4243:4258 structural_instability_index <> propagation_risk defax
+R4260:4260 structural_instability_index <> t:27 var
+R4283:4291 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4266:4280 structural_instability_index <> w_memory_burden proj
+R4282:4282 structural_instability_index <> W:26 var
+R4292:4304 structural_instability_index <> memory_burden defax
+R4306:4306 structural_instability_index <> t:27 var
+R4336:4338 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4312:4333 structural_instability_index <> w_persistence_tendency proj
+R4335:4335 structural_instability_index <> W:26 var
+R4339:4358 structural_instability_index <> persistence_tendency defax
+R4360:4360 structural_instability_index <> t:27 var
+ind 4560:4571 <> WarningLevel
+constr 4587:4596 <> WL_Nominal
+constr 4602:4609 <> WL_Watch
+constr 4615:4621 <> WL_High
+constr 4627:4637 <> WL_Critical
+scheme 4560:4571 <> WarningLevel_rect
+scheme 4560:4571 <> WarningLevel_ind
+scheme 4560:4571 <> WarningLevel_rec
+scheme 4560:4571 <> WarningLevel_sind
+rec 4648:4660 <> SIIThresholds
+proj 4690:4698 <> tau_watch
+proj 4710:4717 <> tau_high
+proj 4730:4741 <> tau_critical
+proj 4750:4767 <> thresholds_ordered
+R4705:4705 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R4725:4725 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R4745:4745 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R4796:4799 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4784:4787 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R4775:4783 structural_instability_index <> tau_watch:31 meth
+R4788:4795 structural_instability_index <> tau_high:32 meth
+R4808:4811 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R4800:4807 structural_instability_index <> tau_high:32 meth
+R4812:4823 structural_instability_index <> tau_critical:33 meth
+def 4841:4852 <> classify_SII
+R4859:4868 structural_instability_index <> SIIWeights rec
+binder 4855:4855 <> W:35
+R4876:4888 structural_instability_index <> SIIThresholds rec
+binder 4872:4872 <> T:36
+R4896:4899 structural_instability_index <> Time defax
+binder 4892:4892 <> t:37
+R4904:4915 structural_instability_index <> WarningLevel ind
+R4931:4933 structural_instability_index <> SII def
+R4935:4935 structural_instability_index <> W:35 var
+R4937:4937 structural_instability_index <> t:37 var
+binder 4926:4926 <> x:38
+R4947:4953 Coq.Reals.RIneq <> Rle_dec thm
+R4956:4967 structural_instability_index <> tau_critical proj
+R4969:4969 structural_instability_index <> T:36 var
+R4972:4972 structural_instability_index <> x:38 var
+R5001:5007 Coq.Reals.RIneq <> Rle_dec thm
+R5010:5017 structural_instability_index <> tau_high proj
+R5019:5019 structural_instability_index <> T:36 var
+R5022:5022 structural_instability_index <> x:38 var
+R5050:5056 Coq.Reals.RIneq <> Rle_dec thm
+R5059:5067 structural_instability_index <> tau_watch proj
+R5069:5069 structural_instability_index <> T:36 var
+R5072:5072 structural_instability_index <> x:38 var
+R5097:5106 structural_instability_index <> WL_Nominal constr
+R5081:5088 structural_instability_index <> WL_Watch constr
+R5032:5038 structural_instability_index <> WL_High constr
+R4979:4989 structural_instability_index <> WL_Critical constr
+prf 5443:5472 <> SII_nonneg_under_nonneg_inputs
+R5490:5499 structural_instability_index <> SIIWeights rec
+binder 5486:5486 <> W:39
+R5507:5510 structural_instability_index <> Time defax
+binder 5503:5503 <> t:40
+R5537:5544 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5518:5534 structural_instability_index <> SIIWeights_nonneg rec
+R5536:5536 structural_instability_index <> W:39 var
+R5558:5565 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5546:5549 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5550:5555 structural_instability_index <> strain defax
+R5557:5557 structural_instability_index <> t:40 var
+R5588:5595 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5567:5570 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5571:5585 structural_instability_index <> strain_velocity defax
+R5587:5587 structural_instability_index <> t:40 var
+R5619:5626 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5597:5600 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5601:5616 structural_instability_index <> rupture_tendency defax
+R5618:5618 structural_instability_index <> t:40 var
+R5647:5654 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5628:5631 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5632:5644 structural_instability_index <> topology_loss defax
+R5646:5646 structural_instability_index <> t:40 var
+R5678:5685 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5656:5659 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5660:5675 structural_instability_index <> propagation_risk defax
+R5677:5677 structural_instability_index <> t:40 var
+R5706:5713 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5687:5690 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5691:5703 structural_instability_index <> memory_burden defax
+R5705:5705 structural_instability_index <> t:40 var
+R5741:5748 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5715:5718 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5719:5738 structural_instability_index <> persistence_tendency defax
+R5740:5740 structural_instability_index <> t:40 var
+R5750:5753 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5754:5756 structural_instability_index <> SII def
+R5758:5758 structural_instability_index <> W:39 var
+R5760:5760 structural_instability_index <> t:40 var
+R5823:5825 structural_instability_index <> SII def
+R5836:5855 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R5866:5877 Coq.Reals.RIneq <> Rmult_le_pos thm
+R5888:5912 structural_instability_index <> w_persistence_tendency_nn proj
+R5836:5855 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R5866:5877 Coq.Reals.RIneq <> Rmult_le_pos thm
+R5888:5912 structural_instability_index <> w_persistence_tendency_nn proj
+R5944:5963 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R5974:5985 Coq.Reals.RIneq <> Rmult_le_pos thm
+R5996:6013 structural_instability_index <> w_memory_burden_nn proj
+R5944:5963 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R5974:5985 Coq.Reals.RIneq <> Rmult_le_pos thm
+R5996:6013 structural_instability_index <> w_memory_burden_nn proj
+R6045:6064 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6075:6086 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6097:6117 structural_instability_index <> w_propagation_risk_nn proj
+R6045:6064 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6075:6086 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6097:6117 structural_instability_index <> w_propagation_risk_nn proj
+R6149:6168 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6179:6190 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6201:6218 structural_instability_index <> w_topology_loss_nn proj
+R6149:6168 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6179:6190 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6201:6218 structural_instability_index <> w_topology_loss_nn proj
+R6250:6269 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6280:6291 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6302:6322 structural_instability_index <> w_rupture_tendency_nn proj
+R6250:6269 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6280:6291 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6302:6322 structural_instability_index <> w_rupture_tendency_nn proj
+R6353:6372 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6353:6372 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R6385:6396 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6407:6417 structural_instability_index <> w_strain_nn proj
+R6385:6396 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6407:6417 structural_instability_index <> w_strain_nn proj
+R6449:6460 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6471:6490 structural_instability_index <> w_strain_velocity_nn proj
+R6449:6460 Coq.Reals.RIneq <> Rmult_le_pos thm
+R6471:6490 structural_instability_index <> w_strain_velocity_nn proj
+prf 6660:6671 <> SII_monotone
+R6689:6698 structural_instability_index <> SIIWeights rec
+binder 6685:6685 <> W:41
+R6710:6713 structural_instability_index <> Time defax
+binder 6702:6703 <> t1:42
+binder 6705:6706 <> t2:43
+R6740:6747 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6721:6737 structural_instability_index <> SIIWeights_nonneg rec
+R6739:6739 structural_instability_index <> W:41 var
+R6770:6777 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6757:6760 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R6748:6753 structural_instability_index <> strain defax
+R6755:6756 structural_instability_index <> t1:42 var
+R6761:6766 structural_instability_index <> strain defax
+R6768:6769 structural_instability_index <> t2:43 var
+R6818:6825 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6796:6799 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R6778:6792 structural_instability_index <> strain_velocity defax
+R6794:6795 structural_instability_index <> t1:42 var
+R6800:6814 structural_instability_index <> strain_velocity defax
+R6816:6817 structural_instability_index <> t2:43 var
+R6868:6875 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6845:6848 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R6826:6841 structural_instability_index <> rupture_tendency defax
+R6843:6844 structural_instability_index <> t1:42 var
+R6849:6864 structural_instability_index <> rupture_tendency defax
+R6866:6867 structural_instability_index <> t2:43 var
+R6912:6919 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6892:6895 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R6876:6888 structural_instability_index <> topology_loss defax
+R6890:6891 structural_instability_index <> t1:42 var
+R6896:6908 structural_instability_index <> topology_loss defax
+R6910:6911 structural_instability_index <> t2:43 var
+R6962:6969 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6939:6942 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R6920:6935 structural_instability_index <> propagation_risk defax
+R6937:6938 structural_instability_index <> t1:42 var
+R6943:6958 structural_instability_index <> propagation_risk defax
+R6960:6961 structural_instability_index <> t2:43 var
+R7006:7013 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6986:6989 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R6970:6982 structural_instability_index <> memory_burden defax
+R6984:6985 structural_instability_index <> t1:42 var
+R6990:7002 structural_instability_index <> memory_burden defax
+R7004:7005 structural_instability_index <> t2:43 var
+R7064:7071 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7037:7040 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R7014:7033 structural_instability_index <> persistence_tendency defax
+R7035:7036 structural_instability_index <> t1:42 var
+R7041:7060 structural_instability_index <> persistence_tendency defax
+R7062:7063 structural_instability_index <> t2:43 var
+R7080:7083 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R7072:7074 structural_instability_index <> SII def
+R7076:7076 structural_instability_index <> W:41 var
+R7078:7079 structural_instability_index <> t1:42 var
+R7084:7086 structural_instability_index <> SII def
+R7088:7088 structural_instability_index <> W:41 var
+R7090:7091 structural_instability_index <> t2:43 var
+R7158:7160 structural_instability_index <> SII def
+R7171:7185 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7171:7185 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7196:7210 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7196:7210 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7221:7235 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7221:7235 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7246:7260 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7246:7260 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7271:7285 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7271:7285 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7296:7310 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7296:7310 Coq.Reals.RIneq <> Rplus_le_compat thm
+R7323:7339 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7350:7360 structural_instability_index <> w_strain_nn proj
+R7323:7339 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7350:7360 structural_instability_index <> w_strain_nn proj
+R7392:7408 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7419:7438 structural_instability_index <> w_strain_velocity_nn proj
+R7392:7408 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7419:7438 structural_instability_index <> w_strain_velocity_nn proj
+R7471:7487 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7498:7518 structural_instability_index <> w_rupture_tendency_nn proj
+R7471:7487 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7498:7518 structural_instability_index <> w_rupture_tendency_nn proj
+R7550:7566 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7577:7594 structural_instability_index <> w_topology_loss_nn proj
+R7550:7566 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7577:7594 structural_instability_index <> w_topology_loss_nn proj
+R7627:7643 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7654:7674 structural_instability_index <> w_propagation_risk_nn proj
+R7627:7643 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7654:7674 structural_instability_index <> w_propagation_risk_nn proj
+R7707:7723 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7734:7751 structural_instability_index <> w_memory_burden_nn proj
+R7707:7723 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7734:7751 structural_instability_index <> w_memory_burden_nn proj
+R7784:7800 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7811:7835 structural_instability_index <> w_persistence_tendency_nn proj
+R7784:7800 Coq.Reals.RIneq <> Rmult_le_compat_l thm
+R7811:7835 structural_instability_index <> w_persistence_tendency_nn proj
+prf 8058:8084 <> le_critical_implies_le_high
+R8101:8113 structural_instability_index <> SIIThresholds rec
+binder 8097:8097 <> T:44
+R8130:8133 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R8120:8127 structural_instability_index <> tau_high proj
+R8129:8129 structural_instability_index <> T:44 var
+R8134:8145 structural_instability_index <> tau_critical proj
+R8147:8147 structural_instability_index <> T:44 var
+R8176:8180 Coq.Init.Logic <> proj2 thm
+R8183:8200 structural_instability_index <> thresholds_ordered proj
+R8176:8180 Coq.Init.Logic <> proj2 thm
+R8183:8200 structural_instability_index <> thresholds_ordered proj
+prf 8219:8242 <> le_high_implies_le_watch
+R8259:8271 structural_instability_index <> SIIThresholds rec
+binder 8255:8255 <> T:45
+R8289:8292 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R8278:8286 structural_instability_index <> tau_watch proj
+R8288:8288 structural_instability_index <> T:45 var
+R8293:8300 structural_instability_index <> tau_high proj
+R8302:8302 structural_instability_index <> T:45 var
+R8331:8335 Coq.Init.Logic <> proj1 thm
+R8338:8355 structural_instability_index <> thresholds_ordered proj
+R8331:8335 Coq.Init.Logic <> proj1 thm
+R8338:8355 structural_instability_index <> thresholds_ordered proj
+prf 8924:8953 <> structural_escalation_contract
+R8971:8980 structural_instability_index <> SIIWeights rec
+binder 8967:8967 <> W:46
+R8988:9000 structural_instability_index <> SIIThresholds rec
+binder 8984:8984 <> T:47
+R9008:9011 structural_instability_index <> Time defax
+binder 9004:9004 <> t:48
+R9038:9045 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9019:9035 structural_instability_index <> SIIWeights_nonneg rec
+R9037:9037 structural_instability_index <> W:46 var
+R9059:9066 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9047:9050 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9051:9056 structural_instability_index <> strain defax
+R9058:9058 structural_instability_index <> t:48 var
+R9089:9096 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9068:9071 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9072:9086 structural_instability_index <> strain_velocity defax
+R9088:9088 structural_instability_index <> t:48 var
+R9120:9127 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9098:9101 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9102:9117 structural_instability_index <> propagation_risk defax
+R9119:9119 structural_instability_index <> t:48 var
+R9155:9231 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9129:9132 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9133:9152 structural_instability_index <> persistence_tendency defax
+R9154:9154 structural_instability_index <> t:48 var
+R9382:9389 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9243:9252 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9232:9240 structural_instability_index <> tau_watch proj
+R9242:9242 structural_instability_index <> T:47 var
+R9338:9346 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9288:9296 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9270:9272 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9253:9267 structural_instability_index <> w_topology_loss proj
+R9269:9269 structural_instability_index <> W:46 var
+R9273:9285 structural_instability_index <> topology_loss defax
+R9287:9287 structural_instability_index <> t:48 var
+R9317:9319 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9297:9314 structural_instability_index <> w_rupture_tendency proj
+R9316:9316 structural_instability_index <> W:46 var
+R9320:9335 structural_instability_index <> rupture_tendency defax
+R9337:9337 structural_instability_index <> t:48 var
+R9364:9366 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9347:9361 structural_instability_index <> w_memory_burden proj
+R9363:9363 structural_instability_index <> W:46 var
+R9367:9379 structural_instability_index <> memory_burden defax
+R9381:9381 structural_instability_index <> t:48 var
+R9408:9411 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R9390:9401 structural_instability_index <> classify_SII def
+R9403:9403 structural_instability_index <> W:46 var
+R9405:9405 structural_instability_index <> T:47 var
+R9407:9407 structural_instability_index <> t:48 var
+R9412:9421 structural_instability_index <> WL_Nominal constr
+R9481:9492 structural_instability_index <> classify_SII def
+R9558:9561 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9547:9555 structural_instability_index <> tau_watch proj
+R9562:9564 structural_instability_index <> SII def
+R9558:9561 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9547:9555 structural_instability_index <> tau_watch proj
+R9562:9564 structural_instability_index <> SII def
+R9587:9589 structural_instability_index <> SII def
+R9710:9719 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9659:9668 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9641:9643 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9624:9638 structural_instability_index <> w_topology_loss proj
+R9644:9656 structural_instability_index <> topology_loss defax
+R9689:9691 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9669:9686 structural_instability_index <> w_rupture_tendency proj
+R9692:9707 structural_instability_index <> rupture_tendency defax
+R9737:9739 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9720:9734 structural_instability_index <> w_memory_burden proj
+R9740:9752 structural_instability_index <> memory_burden defax
+R9602:9610 Coq.Reals.RIneq <> Rle_trans thm
+R9710:9719 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9659:9668 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9641:9643 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9624:9638 structural_instability_index <> w_topology_loss proj
+R9644:9656 structural_instability_index <> topology_loss defax
+R9689:9691 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9669:9686 structural_instability_index <> w_rupture_tendency proj
+R9692:9707 structural_instability_index <> rupture_tendency defax
+R9737:9739 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9720:9734 structural_instability_index <> w_memory_burden proj
+R9740:9752 structural_instability_index <> memory_burden defax
+R9602:9610 Coq.Reals.RIneq <> Rle_trans thm
+R9875:9886 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R10010:10020 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9958:9968 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9908:9918 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9897:9899 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9887:9894 structural_instability_index <> w_strain proj
+R9900:9905 structural_instability_index <> strain defax
+R9938:9940 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9919:9935 structural_instability_index <> w_strain_velocity proj
+R9941:9955 structural_instability_index <> strain_velocity defax
+R9989:9991 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9969:9986 structural_instability_index <> w_propagation_risk proj
+R9992:10007 structural_instability_index <> propagation_risk defax
+R10045:10047 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R10021:10042 structural_instability_index <> w_persistence_tendency proj
+R10048:10067 structural_instability_index <> persistence_tendency defax
+R9875:9886 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R10010:10020 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9958:9968 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9908:9918 Coq.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R9897:9899 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9887:9894 structural_instability_index <> w_strain proj
+R9900:9905 structural_instability_index <> strain defax
+R9938:9940 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9919:9935 structural_instability_index <> w_strain_velocity proj
+R9941:9955 structural_instability_index <> strain_velocity defax
+R9989:9991 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9969:9986 structural_instability_index <> w_propagation_risk proj
+R9992:10007 structural_instability_index <> propagation_risk defax
+R10045:10047 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R10021:10042 structural_instability_index <> w_persistence_tendency proj
+R10048:10067 structural_instability_index <> persistence_tendency defax
+R10095:10114 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R10125:10136 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10147:10171 structural_instability_index <> w_persistence_tendency_nn proj
+R10095:10114 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R10125:10136 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10147:10171 structural_instability_index <> w_persistence_tendency_nn proj
+R10209:10228 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R10239:10250 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10261:10281 structural_instability_index <> w_propagation_risk_nn proj
+R10209:10228 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R10239:10250 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10261:10281 structural_instability_index <> w_propagation_risk_nn proj
+R10319:10338 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R10319:10338 Coq.Reals.RIneq <> Rplus_le_le_0_compat thm
+R10357:10368 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10379:10389 structural_instability_index <> w_strain_nn proj
+R10357:10368 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10379:10389 structural_instability_index <> w_strain_nn proj
+R10427:10438 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10449:10468 structural_instability_index <> w_strain_velocity_nn proj
+R10427:10438 Coq.Reals.RIneq <> Rmult_le_pos thm
+R10449:10468 structural_instability_index <> w_strain_velocity_nn proj
+R10592:10598 Coq.Reals.RIneq <> Rle_dec thm
+R10601:10612 structural_instability_index <> tau_critical proj
+R10618:10620 structural_instability_index <> SII def
+R10592:10598 Coq.Reals.RIneq <> Rle_dec thm
+R10601:10612 structural_instability_index <> tau_critical proj
+R10618:10620 structural_instability_index <> SII def
+R10675:10681 Coq.Reals.RIneq <> Rle_dec thm
+R10684:10691 structural_instability_index <> tau_high proj
+R10697:10699 structural_instability_index <> SII def
+R10675:10681 Coq.Reals.RIneq <> Rle_dec thm
+R10684:10691 structural_instability_index <> tau_high proj
+R10697:10699 structural_instability_index <> SII def
+R10758:10764 Coq.Reals.RIneq <> Rle_dec thm
+R10767:10775 structural_instability_index <> tau_watch proj
+R10781:10783 structural_instability_index <> SII def
+R10758:10764 Coq.Reals.RIneq <> Rle_dec thm
+R10767:10775 structural_instability_index <> tau_watch proj
+R10781:10783 structural_instability_index <> SII def
+ax 11465:11489 <> structural_judgement_at_t
+R11497:11500 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11493:11496 structural_instability_index <> Time defax
+ax 11514:11539 <> SJ_ConnectivityPartition_t
+binder 11550:11550 <> t:50
+R11580:11583 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11553:11577 structural_instability_index <> structural_judgement_at_t defax
+R11579:11579 structural_instability_index <> t:50 var
+ax 11596:11609 <> SJ_CycleLoss_t
+binder 11632:11632 <> t:52
+R11662:11665 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11635:11659 structural_instability_index <> structural_judgement_at_t defax
+R11661:11661 structural_instability_index <> t:52 var
+ax 11678:11689 <> SJ_NoBreak_t
+binder 11714:11714 <> t:54
+R11744:11747 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11717:11741 structural_instability_index <> structural_judgement_at_t defax
+R11743:11743 structural_instability_index <> t:54 var
+prf 11848:11879 <> SJ_partition_implies_not_nominal
+R11897:11906 structural_instability_index <> SIIWeights rec
+binder 11893:11893 <> W:56
+R11914:11926 structural_instability_index <> SIIThresholds rec
+binder 11910:11910 <> T:57
+R11934:11937 structural_instability_index <> Time defax
+binder 11930:11930 <> t:58
+R11946:11970 structural_instability_index <> structural_judgement_at_t defax
+R11972:11972 structural_instability_index <> t:58 var
+binder 11941:11942 <> sj:59
+R12011:12094 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11980:12005 structural_instability_index <> SJ_ConnectivityPartition_t prfax
+R12007:12007 structural_instability_index <> t:58 var
+R12009:12010 structural_instability_index <> sj:59 var
+R12117:12124 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12106:12109 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R12095:12103 structural_instability_index <> tau_watch proj
+R12105:12105 structural_instability_index <> T:57 var
+R12110:12112 structural_instability_index <> SII def
+R12114:12114 structural_instability_index <> W:56 var
+R12116:12116 structural_instability_index <> t:58 var
+R12143:12146 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R12125:12136 structural_instability_index <> classify_SII def
+R12138:12138 structural_instability_index <> W:56 var
+R12140:12140 structural_instability_index <> T:57 var
+R12142:12142 structural_instability_index <> t:58 var
+R12147:12156 structural_instability_index <> WL_Nominal constr
+R12205:12216 structural_instability_index <> classify_SII def
+R12231:12237 Coq.Reals.RIneq <> Rle_dec thm
+R12240:12251 structural_instability_index <> tau_critical proj
+R12257:12259 structural_instability_index <> SII def
+R12231:12237 Coq.Reals.RIneq <> Rle_dec thm
+R12240:12251 structural_instability_index <> tau_critical proj
+R12257:12259 structural_instability_index <> SII def
+R12308:12314 Coq.Reals.RIneq <> Rle_dec thm
+R12317:12324 structural_instability_index <> tau_high proj
+R12334:12336 structural_instability_index <> SII def
+R12308:12314 Coq.Reals.RIneq <> Rle_dec thm
+R12317:12324 structural_instability_index <> tau_high proj
+R12334:12336 structural_instability_index <> SII def
+R12385:12391 Coq.Reals.RIneq <> Rle_dec thm
+R12394:12402 structural_instability_index <> tau_watch proj
+R12411:12413 structural_instability_index <> SII def
+R12385:12391 Coq.Reals.RIneq <> Rle_dec thm
+R12394:12402 structural_instability_index <> tau_watch proj
+R12411:12413 structural_instability_index <> SII def
+prf 12555:12579 <> SJ_cycle_loss_not_nominal
+R12597:12606 structural_instability_index <> SIIWeights rec
+binder 12593:12593 <> W:60
+R12614:12626 structural_instability_index <> SIIThresholds rec
+binder 12610:12610 <> T:61
+R12634:12637 structural_instability_index <> Time defax
+binder 12630:12630 <> t:62
+R12646:12670 structural_instability_index <> structural_judgement_at_t defax
+R12672:12672 structural_instability_index <> t:62 var
+binder 12641:12642 <> sj:63
+R12699:12706 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12680:12693 structural_instability_index <> SJ_CycleLoss_t prfax
+R12695:12695 structural_instability_index <> t:62 var
+R12697:12698 structural_instability_index <> sj:63 var
+R12729:12736 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12718:12721 Coq.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R12707:12715 structural_instability_index <> tau_watch proj
+R12717:12717 structural_instability_index <> T:61 var
+R12722:12724 structural_instability_index <> SII def
+R12726:12726 structural_instability_index <> W:60 var
+R12728:12728 structural_instability_index <> t:62 var
+R12755:12758 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R12737:12748 structural_instability_index <> classify_SII def
+R12750:12750 structural_instability_index <> W:60 var
+R12752:12752 structural_instability_index <> T:61 var
+R12754:12754 structural_instability_index <> t:62 var
+R12759:12768 structural_instability_index <> WL_Nominal constr
+R12817:12828 structural_instability_index <> classify_SII def
+R12843:12849 Coq.Reals.RIneq <> Rle_dec thm
+R12852:12863 structural_instability_index <> tau_critical proj
+R12869:12871 structural_instability_index <> SII def
+R12843:12849 Coq.Reals.RIneq <> Rle_dec thm
+R12852:12863 structural_instability_index <> tau_critical proj
+R12869:12871 structural_instability_index <> SII def
+R12920:12926 Coq.Reals.RIneq <> Rle_dec thm
+R12929:12936 structural_instability_index <> tau_high proj
+R12946:12948 structural_instability_index <> SII def
+R12920:12926 Coq.Reals.RIneq <> Rle_dec thm
+R12929:12936 structural_instability_index <> tau_high proj
+R12946:12948 structural_instability_index <> SII def
+R12997:13003 Coq.Reals.RIneq <> Rle_dec thm
+R13006:13014 structural_instability_index <> tau_watch proj
+R13023:13025 structural_instability_index <> SII def
+R12997:13003 Coq.Reals.RIneq <> Rle_dec thm
+R13006:13014 structural_instability_index <> tau_watch proj
+R13023:13025 structural_instability_index <> SII def
+prf 13238:13267 <> SJ_no_break_low_memory_nominal
+R13285:13294 structural_instability_index <> SIIWeights rec
+binder 13281:13281 <> W:64
+R13302:13314 structural_instability_index <> SIIThresholds rec
+binder 13298:13298 <> T:65
+R13322:13325 structural_instability_index <> Time defax
+binder 13318:13318 <> t:66
+R13334:13358 structural_instability_index <> structural_judgement_at_t defax
+R13360:13360 structural_instability_index <> t:66 var
+binder 13329:13330 <> sj:67
+R13385:13465 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13368:13379 structural_instability_index <> SJ_NoBreak_t prfax
+R13381:13381 structural_instability_index <> t:66 var
+R13383:13384 structural_instability_index <> sj:67 var
+R13487:13494 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13473:13475 Coq.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R13466:13468 structural_instability_index <> SII def
+R13470:13470 structural_instability_index <> W:64 var
+R13472:13472 structural_instability_index <> t:66 var
+R13476:13484 structural_instability_index <> tau_watch proj
+R13486:13486 structural_instability_index <> T:65 var
+R13513:13515 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13495:13506 structural_instability_index <> classify_SII def
+R13508:13508 structural_instability_index <> W:64 var
+R13510:13510 structural_instability_index <> T:65 var
+R13512:13512 structural_instability_index <> t:66 var
+R13516:13525 structural_instability_index <> WL_Nominal constr
+R13575:13592 structural_instability_index <> thresholds_ordered proj
+R13575:13592 structural_instability_index <> thresholds_ordered proj
+R13620:13631 structural_instability_index <> classify_SII def
+R13646:13652 Coq.Reals.RIneq <> Rle_dec thm
+R13655:13666 structural_instability_index <> tau_critical proj
+R13672:13674 structural_instability_index <> SII def
+R13646:13652 Coq.Reals.RIneq <> Rle_dec thm
+R13655:13666 structural_instability_index <> tau_critical proj
+R13672:13674 structural_instability_index <> SII def
+R13729:13735 Coq.Reals.RIneq <> Rle_dec thm
+R13738:13745 structural_instability_index <> tau_high proj
+R13751:13753 structural_instability_index <> SII def
+R13729:13735 Coq.Reals.RIneq <> Rle_dec thm
+R13738:13745 structural_instability_index <> tau_high proj
+R13751:13753 structural_instability_index <> SII def
+R13812:13818 Coq.Reals.RIneq <> Rle_dec thm
+R13821:13829 structural_instability_index <> tau_watch proj
+R13835:13837 structural_instability_index <> SII def
+R13812:13818 Coq.Reals.RIneq <> Rle_dec thm
+R13821:13829 structural_instability_index <> tau_watch proj
+R13835:13837 structural_instability_index <> SII def

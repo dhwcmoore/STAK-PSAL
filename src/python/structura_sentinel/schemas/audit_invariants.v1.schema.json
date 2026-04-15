@@ -1,0 +1,93 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Boundary Logic Audit Invariants v1",
+  "description": "Topological invariants produced by the Python homology engine and consumed by the OCaml monitoring kernel.",
+  "type": "object",
+  "required": ["schema_version", "audit_id", "created_utc", "source", "complex_summary", "homology", "integrity"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "audit_invariants.v1"
+    },
+    "audit_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "object",
+      "required": ["engine", "engine_version", "inputs_hash"],
+      "additionalProperties": false,
+      "properties": {
+        "engine":         { "type": "string", "minLength": 1 },
+        "engine_version": { "type": "string", "minLength": 1 },
+        "inputs_hash":    { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "complex_summary": {
+      "type": "object",
+      "required": ["max_dim", "cell_counts", "boundary_squared_zero_verified"],
+      "additionalProperties": false,
+      "properties": {
+        "max_dim": { "type": "integer", "minimum": 0 },
+        "cell_counts": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "boundary_squared_zero_verified": { "type": "boolean" },
+        "thinness_verified": { "type": "boolean" }
+      }
+    },
+    "homology": {
+      "type": "object",
+      "required": ["betti", "torsion"],
+      "additionalProperties": false,
+      "properties": {
+        "betti": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "torsion": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": { "type": "integer", "minimum": 2 }
+          }
+        }
+      }
+    },
+    "witnesses": {
+      "type": "object",
+      "properties": {
+        "cycles_optional": {
+          "type": "object",
+          "required": ["enabled", "encoding", "data"],
+          "properties": {
+            "enabled":  { "type": "boolean" },
+            "encoding": { "type": "string" },
+            "data":     {}
+          }
+        }
+      }
+    },
+    "advisories": {
+      "type": "object",
+      "properties": {
+        "structural_cavities":         { "type": "array", "items": { "type": "integer" } },
+        "torsion_parity_obstructions": { "type": "array" }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "required": ["payload_sha256"],
+      "additionalProperties": false,
+      "properties": {
+        "payload_sha256":    { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "signature_optional": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "case": "IDV0_nominal",
+    "expected_sj": "SJ_SAFE",
+    "expected_mech": "NOMINAL",
+    "expected_level": "Nominal",
+    "fused_sj": "SJ_SHIFT",
+    "mechanism": "CONTROLLED_INVARIANCE",
+    "topology_stress": 0.0,
+    "fault_onset_index": 160,
+    "n_windows": 185,
+    "sii": {
+      "first_watch_index": 0,
+      "first_high_index": 0,
+      "first_critical_index": 99,
+      "max_score": 3.8864,
+      "level_at_onset": "High",
+      "watch_lead_time": 160,
+      "high_lead_time": 160,
+      "critical_lead_time": -335
+    },
+    "temporal_memory": {
+      "profile": "tep_v1",
+      "short_memory_final": 0.3524,
+      "long_memory_final": 0.3525,
+      "burst_memory_final": 0.0,
+      "cyclical_reminiscence_final": 0.0,
+      "memory_burden_final": 0.2467,
+      "dominant_memory_mode": "long_memory"
+    }
+  },
+  {
+    "case": "IDV1_transient",
+    "expected_sj": "SJ_SHIFT",
+    "expected_mech": "TRANSIENT_BREAK",
+    "expected_level": "Watch",
+    "fused_sj": "SJ_SHIFT",
+    "mechanism": "TRANSIENT_BREAK",
+    "topology_stress": 0.1311,
+    "fault_onset_index": 160,
+    "n_windows": 185,
+    "sii": {
+      "first_watch_index": 2,
+      "first_high_index": 18,
+      "first_critical_index": 28,
+      "max_score": 5.1748,
+      "level_at_onset": "Critical",
+      "watch_lead_time": 150,
+      "high_lead_time": 70,
+      "critical_lead_time": 20
+    },
+    "temporal_memory": {
+      "profile": "tep_v1",
+      "short_memory_final": 0.0589,
+      "long_memory_final": 0.0816,
+      "burst_memory_final": 0.0,
+      "cyclical_reminiscence_final": 0.0,
+      "memory_burden_final": 0.048,
+      "dominant_memory_mode": "long_memory"
+    }
+  },
+  {
+    "case": "IDV2_closed_loop",
+    "expected_sj": "SJ_SHIFT",
+    "expected_mech": "CONTROLLED_INVARIANCE",
+    "expected_level": "Watch",
+    "fused_sj": "SJ_SHIFT",
+    "mechanism": "CONTROLLED_INVARIANCE",
+    "topology_stress": 0.0108,
+    "fault_onset_index": 160,
+    "n_windows": 185,
+    "sii": {
+      "first_watch_index": 0,
+      "first_high_index": 0,
+      "first_critical_index": 34,
+      "max_score": 4.7684,
+      "level_at_onset": "Nominal",
+      "watch_lead_time": 160,
+      "high_lead_time": 160,
+      "critical_lead_time": -10
+    },
+    "temporal_memory": {
+      "profile": "tep_v1",
+      "short_memory_final": 0.1453,
+      "long_memory_final": 0.164,
+      "burst_memory_final": 0.0,
+      "cyclical_reminiscence_final": 0.0,
+      "memory_burden_final": 0.1073,
+      "dominant_memory_mode": "long_memory"
+    }
+  },
+  {
+    "case": "IDV6_collapse",
+    "expected_sj": "SJ_RUPTURE",
+    "expected_mech": "DEGENERATE_SATURATION",
+    "expected_level": "Critical",
+    "fused_sj": "SJ_RUPTURE",
+    "mechanism": "PERSISTENT_WEAKENING",
+    "topology_stress": 0.9,
+    "fault_onset_index": 160,
+    "n_windows": 185,
+    "sii": {
+      "first_watch_index": 1,
+      "first_high_index": 31,
+      "first_critical_index": 32,
+      "max_score": 5.0648,
+      "level_at_onset": "Critical",
+      "watch_lead_time": 155,
+      "high_lead_time": 5,
+      "critical_lead_time": 0
+    },
+    "temporal_memory": {
+      "profile": "tep_v1",
+      "short_memory_final": 1.0,
+      "long_memory_final": 1.0,
+      "burst_memory_final": 0.0,
+      "cyclical_reminiscence_final": 0.0,
+      "memory_burden_final": 0.7,
+      "dominant_memory_mode": "short_memory"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+DIGEST b688a0ea969415a423efc8c5c9dfd68e
+FFlocqClassification
+R84:89 Stdlib.QArith.QArith <> <> lib
+R119:123 Stdlib.Reals.Reals <> <> lib
+R153:158 Stdlib.Strings.String <> <> lib
+R188:191 Stdlib.Lists.List <> <> lib
+R221:224 Stdlib.Bool.Bool <> <> lib
+R254:258 Stdlib.Arith.Arith <> <> lib
+R287:295 Flocq.Core.Defs <> <> lib
+R324:338 Flocq.Core.Float_prop <> <> lib
+R367:382 Flocq.Core.Generic_fmt <> <> lib
+R411:423 Flocq.Core.Round_NE <> <> lib
+R441:460 Flocq.IEEE754.Binary <> <> lib
+R478:495 Flocq.IEEE754.Bits <> <> lib
+R513:527 Flocq.Core.Raux <> <> lib

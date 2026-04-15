@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "rule_id": "rule.hc01.feed.redundancy_required",
+      "kind": "topological",
+      "scope": "HC01-FeedLoop",
+      "condition": "feed_loop_redundancy_required",
+      "failure_label": "SJ_RedundancyLoss",
+      "weight": 0.9,
+      "description": "Feed loop must maintain at least one active redundant path (P-204A or P-204B)"
+    },
+    {
+      "rule_id": "rule.hc01.contain.integrity_required",
+      "kind": "topological",
+      "scope": "HC01-Containment",
+      "condition": "containment_integrity_required",
+      "failure_label": "SJ_ContainmentRisk",
+      "weight": 1.0,
+      "description": "Containment block valves (XV-8801, XV-8802) must form a closed isolation boundary when required"
+    },
+    {
+      "rule_id": "rule.hc01.startup.ramp_coherence",
+      "kind": "topological",
+      "scope": "__all__",
+      "condition": "startup_ramp_coherence",
+      "failure_label": "SJ_PathMismatch",
+      "weight": 0.7,
+      "description": "During startup, feed path and pressure ramp must progress in a monotonically coherent sequence"
+    },
+    {
+      "rule_id": "rule.hc01.feed.low_conversion_alarm",
+      "kind": "physical",
+      "scope": "HC01-FeedLoop",
+      "condition": "low_conversion_alarm",
+      "failure_label": "SJ_CycleLoss",
+      "weight": 0.6,
+      "description": "Feed conversion rate below minimum threshold triggers cycle-loss classification"
+    },
+    {
+      "rule_id": "rule.hc01.feed.low_flow_alarm",
+      "kind": "physical",
+      "scope": "HC01-FeedLoop",
+      "condition": "low_flow_alarm",
+      "failure_label": "SJ_CycleLoss",
+      "weight": 0.5,
+      "description": "Feed flow below minimum operating threshold"
+    },
+    {
+      "rule_id": "rule.hc01.feed.low_feed_flow_alarm",
+      "kind": "physical",
+      "scope": "HC01-FeedLoop",
+      "condition": "low_feed_flow_alarm",
+      "failure_label": "SJ_CycleLoss",
+      "weight": 0.5,
+      "description": "Feed-specific low-flow alarm — suppressed in recycle_mode"
+    },
+    {
+      "rule_id": "rule.hc01.feed.idle_flow_alarm",
+      "kind": "physical",
+      "scope": "HC01-FeedLoop",
+      "condition": "idle_flow_alarm",
+      "failure_label": "SJ_IsolationEmerging",
+      "weight": 0.4,
+      "description": "Flow near-zero indicating idle or isolated state — suppressed in maintenance_bypass"
+    },
+    {
+      "rule_id": "rule.hc01.feed.redundancy_loss_alarm",
+      "kind": "topological",
+      "scope": "HC01-FeedLoop",
+      "condition": "redundancy_loss_alarm",
+      "failure_label": "SJ_RedundancyLoss",
+      "weight": 0.7,
+      "description": "Redundancy loss alarm — suppressed in shutdown and maintenance_bypass modes"
+    },
+    {
+      "rule_id": "rule.hc01.shutdown.isolation_alarm",
+      "kind": "topological",
+      "scope": "__all__",
+      "condition": "isolation_alarm",
+      "failure_label": "SJ_IsolationEmerging",
+      "weight": 0.6,
+      "description": "Isolation alarm — suppressed in shutdown mode when deliberate"
+    },
+    {
+      "rule_id": "rule.hc01.recycle.path_instability",
+      "kind": "temporal",
+      "scope": "HC01-RecycleLoop",
+      "condition": "temporary_feed_path_instability",
+      "failure_label": "SJ_PathMismatch",
+      "weight": 0.5,
+      "description": "Temporary feed-path instability — allowed break in partial_load mode"
+    },
+    {
+      "rule_id": "rule.hc01.quench.instability",
+      "kind": "temporal",
+      "scope": "__all__",
+      "condition": "quench_line_instability",
+      "failure_label": "SJ_PathMismatch",
+      "weight": 0.5,
+      "description": "Quench line instability — allowed break in startup mode"
+    },
+    {
+      "rule_id": "rule.hc01.feed.path_instability",
+      "kind": "temporal",
+      "scope": "HC01-FeedLoop",
+      "condition": "feed_path_instability",
+      "failure_label": "SJ_PathMismatch",
+      "weight": 0.5,
+      "description": "Feed-path instability — allowed break in startup mode"
+    },
+    {
+      "rule_id": "rule.shutdown.declared_isolation",
+      "kind": "topological",
+      "scope": "__all__",
+      "condition": "declared_isolation_edges",
+      "failure_label": "SJ_FullPartition",
+      "weight": 0.6,
+      "description": "Declared isolation edges — allowed break in shutdown and maintenance_bypass"
+    },
+    {
+      "rule_id": "rule.shutdown.feed_isolation",
+      "kind": "topological",
+      "scope": "HC01-FeedLoop",
+      "condition": "feed_isolation",
+      "failure_label": "SJ_FullPartition",
+      "weight": 0.7,
+      "description": "Feed isolation during controlled shutdown — allowed break in shutdown mode"
+    }
+  ]
+}

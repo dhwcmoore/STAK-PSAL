@@ -1,0 +1,154 @@
+{
+  "params": {
+    "window_size": 40,
+    "stride": 5,
+    "epsilon": 0.0,
+    "manifest": "validation/tep/configs/tep_batch_manifest.json"
+  },
+  "total_runs": 6,
+  "successful_runs": 6,
+  "failed_runs": 0,
+  "sj_counts": {
+    "SJ_SAFE": 1,
+    "SJ_SHIFT": 4,
+    "SJ_RUPTURE": 1
+  },
+  "by_fault": {
+    "IDV0": [
+      "SJ_SAFE"
+    ],
+    "IDV1": [
+      "SJ_SHIFT"
+    ],
+    "IDV13": [
+      "SJ_SHIFT"
+    ],
+    "IDV2": [
+      "SJ_RUPTURE",
+      "SJ_SHIFT"
+    ],
+    "IDV6": [
+      "SJ_SHIFT"
+    ]
+  },
+  "by_mode": {
+    "Mode1": [
+      "SJ_RUPTURE",
+      "SJ_SAFE",
+      "SJ_SHIFT",
+      "SJ_SHIFT",
+      "SJ_SHIFT",
+      "SJ_SHIFT"
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "mode1_idv0_nominal",
+      "fault_id": "IDV0",
+      "operating_mode": "Mode1",
+      "fault_onset_index": null,
+      "notes": "Nominal run \u2014 no fault. Expected: SJ_SAFE throughout.",
+      "row_count": 200,
+      "resolved_signal_count": 9,
+      "median_beta_1_baseline": 162.0,
+      "median_beta_1_post_onset": null,
+      "first_shift_window_mid": 29,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": null,
+      "final_sj": "SJ_SAFE",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "mode1_idv2_moderate",
+      "fault_id": "IDV2",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 160,
+      "notes": "Inert buildup, moderate drift. Expected: SJ_SHIFT, no rupture.",
+      "row_count": 200,
+      "resolved_signal_count": 9,
+      "median_beta_1_baseline": 164.0,
+      "median_beta_1_post_onset": 72.0,
+      "first_shift_window_mid": 29,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": 131,
+      "final_sj": "SJ_SHIFT",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "mode1_idv2_hard",
+      "fault_id": "IDV2",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 120,
+      "notes": "Inert buildup, steep drift. Expected: SJ_RUPTURE.",
+      "row_count": 200,
+      "resolved_signal_count": 9,
+      "median_beta_1_baseline": 194.0,
+      "median_beta_1_post_onset": 52.5,
+      "first_shift_window_mid": 34,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": 86,
+      "final_sj": "SJ_RUPTURE",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "mode1_idv1_step",
+      "fault_id": "IDV1",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 140,
+      "notes": "A/C feed ratio step change. Expected: abrupt SJ_SHIFT or SJ_RUPTURE.",
+      "row_count": 200,
+      "resolved_signal_count": 9,
+      "median_beta_1_baseline": 171.0,
+      "median_beta_1_post_onset": 126.0,
+      "first_shift_window_mid": 124,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": 16,
+      "final_sj": "SJ_SHIFT",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "mode1_idv13_drift",
+      "fault_id": "IDV13",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 80,
+      "notes": "Slow reactor temperature drift. Expected: late SJ_SHIFT, tests detection lead.",
+      "row_count": 200,
+      "resolved_signal_count": 9,
+      "median_beta_1_baseline": 163.0,
+      "median_beta_1_post_onset": 123.5,
+      "first_shift_window_mid": 64,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": 16,
+      "final_sj": "SJ_SHIFT",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "run_id": "mode1_idv6_step",
+      "fault_id": "IDV6",
+      "operating_mode": "Mode1",
+      "fault_onset_index": 150,
+      "notes": "A-feed step \u2014 reactor pressure drop, recycle spike. Expected: SJ_SHIFT.",
+      "row_count": 200,
+      "resolved_signal_count": 9,
+      "median_beta_1_baseline": 189.0,
+      "median_beta_1_post_onset": 111.0,
+      "first_shift_window_mid": 29,
+      "first_rupture_window_mid": null,
+      "warning_lead_vs_onset": 121,
+      "final_sj": "SJ_SHIFT",
+      "max_sj_seen": "SJ_SHIFT",
+      "status": "ok",
+      "error": null
+    }
+  ]
+}

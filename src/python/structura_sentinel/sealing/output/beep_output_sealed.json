@@ -1,0 +1,236 @@
+{
+  "schema_version": "beep_audit.v1",
+  "created_utc": "2026-04-10T10:32:34.175521+00:00",
+  "payload": {
+    "risk_score": 8.552,
+    "risk_level": "CRITICAL",
+    "structural_break": true,
+    "structural_reason": "connectivity_partition",
+    "structural_judgement_source": "ocaml",
+    "structural_semantics_version": "v1",
+    "structural_inputs": {
+      "nominal_b0": 1,
+      "nominal_b1": 1,
+      "fault_b0": 2,
+      "fault_b1": 0
+    },
+    "rupture_semantics_version": "v1",
+    "rupture_contract": "rupture_contract.v",
+    "rupture_features": {
+      "event_count": 4,
+      "filtered_event_count": 4,
+      "max_peak_rho": 13.892031859388117,
+      "phase_threshold": 70
+    },
+    "sii_score": 6.421,
+    "sii_level": "Critical",
+    "sii_engine": "python_baseline_v1",
+    "semantic_contracts": {
+      "structural_semantics_version": "v1",
+      "structural_judgement_source": "ocaml",
+      "structural_contract": "structural_judgement_contract.v",
+      "rupture_contract": "rupture_contract.v",
+      "risk_contract": "risk_escalation_contract.v",
+      "guardrails_enforced": true
+    },
+    "signals": {
+      "rupture_score": 7.368,
+      "invariant_score": 10.0,
+      "sii_score": 6.421,
+      "sii_level": "Critical",
+      "sii": {
+        "engine": "python_baseline_v1",
+        "max_score": 6.421,
+        "first_watch_index": 1,
+        "first_high_index": 1,
+        "first_critical_index": 1
+      },
+      "rupture": {
+        "engine": "rupture-engine",
+        "event_count": 4,
+        "raw": [
+          {
+            "candidate_index": 76,
+            "candidate_timestamp": "2020-04-17",
+            "confirmed_index": 77,
+            "confirmed_timestamp": "2020-04-20",
+            "peak_rho": 13.184899955038816,
+            "confirmation_k": 3,
+            "confirmation_m": 2
+          },
+          {
+            "candidate_index": 78,
+            "candidate_timestamp": "2020-04-21",
+            "confirmed_index": 90,
+            "confirmed_timestamp": "2020-05-07",
+            "peak_rho": 12.674112092684306,
+            "confirmation_k": 3,
+            "confirmation_m": 2
+          },
+          {
+            "candidate_index": 91,
+            "candidate_timestamp": "2020-05-08",
+            "confirmed_index": 92,
+            "confirmed_timestamp": "2020-05-11",
+            "peak_rho": 13.293370769863854,
+            "confirmation_k": 3,
+            "confirmation_m": 2
+          },
+          {
+            "candidate_index": 93,
+            "candidate_timestamp": "2020-05-12",
+            "confirmed_index": 98,
+            "confirmed_timestamp": "2020-05-19",
+            "peak_rho": 13.892031859388117,
+            "confirmation_k": 3,
+            "confirmation_m": 2
+          }
+        ],
+        "classified_events": [
+          {
+            "candidate_index": 76,
+            "candidate_timestamp": "2020-04-17",
+            "confirmed_index": 77,
+            "confirmed_timestamp": "2020-04-20",
+            "peak_rho": 13.184899955038816,
+            "confirmation_k": 3,
+            "confirmation_m": 2,
+            "classification": "Primary Rupture"
+          },
+          {
+            "candidate_index": 78,
+            "candidate_timestamp": "2020-04-21",
+            "confirmed_index": 90,
+            "confirmed_timestamp": "2020-05-07",
+            "peak_rho": 12.674112092684306,
+            "confirmation_k": 3,
+            "confirmation_m": 2,
+            "classification": "Primary Rupture"
+          },
+          {
+            "candidate_index": 91,
+            "candidate_timestamp": "2020-05-08",
+            "confirmed_index": 92,
+            "confirmed_timestamp": "2020-05-11",
+            "peak_rho": 13.293370769863854,
+            "confirmation_k": 3,
+            "confirmation_m": 2,
+            "classification": "Escalation"
+          },
+          {
+            "candidate_index": 93,
+            "candidate_timestamp": "2020-05-12",
+            "confirmed_index": 98,
+            "confirmed_timestamp": "2020-05-19",
+            "peak_rho": 13.892031859388117,
+            "confirmation_k": 3,
+            "confirmation_m": 2,
+            "classification": "Escalation"
+          }
+        ],
+        "scenario_meta": {
+          "name": "scenA_base",
+          "total_rows": 110,
+          "warmup_start": 0,
+          "warmup_end": 49,
+          "phase1_start": 50,
+          "phase1_end": 69,
+          "phase2_start": 70,
+          "phase2_end": 89,
+          "phase3_start": 90,
+          "phase3_end": 109,
+          "warmup_ts": "2020-01-02",
+          "phase1_ts": "2020-03-12",
+          "phase2_ts": "2020-04-09",
+          "phase3_ts": "2020-05-07",
+          "phase1_params": {
+            "mu": 0.003,
+            "sigma": 0.008,
+            "vol": 1000000
+          },
+          "phase2_params": {
+            "mu": -0.005,
+            "sigma": 0.025,
+            "vol": 3000000
+          },
+          "phase3_params": {
+            "mu": -0.012,
+            "sigma": 0.04,
+            "vol": 6000000
+          }
+        },
+        "detection_start_index": null,
+        "warmup_mode": "adaptive_with_fallback"
+      },
+      "invariants": {
+        "engine": "boundary-invariants",
+        "mode": "real",
+        "stages": [
+          {
+            "region_id": "warmup",
+            "system": "cluster_nominal",
+            "b0": 1,
+            "b1": 1
+          },
+          {
+            "region_id": "phase1",
+            "system": "cluster_link_fault",
+            "b0": 1,
+            "b1": 0
+          },
+          {
+            "region_id": "phase2",
+            "system": "cluster_partition",
+            "b0": 2,
+            "b1": 0
+          }
+        ],
+        "nominal_betti": {
+          "b0": 1,
+          "b1": 1
+        },
+        "fault_betti": {
+          "b0": 2,
+          "b1": 0
+        },
+        "structural_inputs": {
+          "nominal_b0": 1,
+          "nominal_b1": 1,
+          "fault_b0": 2,
+          "fault_b1": 0
+        },
+        "structural_judgement": "SJ_ConnectivityPartition",
+        "structural_judgement_source": "ocaml",
+        "structural_semantics_version": "v1",
+        "advisories": [
+          {
+            "code": "CLUSTER_RING_VIOLATED",
+            "severity": "WARNING",
+            "delta_b1": -1,
+            "message": "Cycle count dropped from 1 to 0."
+          },
+          {
+            "code": "CONNECTIVITY_PARTITION",
+            "severity": "CRITICAL",
+            "delta_b0": 1,
+            "message": "Connected components increased from 1 to 2."
+          }
+        ],
+        "raw_output": "=== Cluster Invariant Demo ===\nSTAGE 1 — warmup\nSystem: cluster_nominal\nBetti: {0: 1, 1: 1}\n\nSTAGE 2 — phase1\nSystem: cluster_link_fault\nBetti: {0: 1, 1: 0}\n[WARNING] CLUSTER_RING_VIOLATED Cycle count dropped from 1 to 0.\n\nSTAGE 3 — phase2\nSystem: cluster_partition\nBetti: {0: 2, 1: 0}\n[CRITICAL] CONNECTIVITY_PARTITION Connected components increased from 1 to 2.\n"
+      }
+    }
+  },
+  "integrity": {
+    "canonicalisation": "json_c14n_v1",
+    "payload_sha256": "ad7517dd30677e85d1fc4244aa88a3f741332b9f4f3c20beb402bad8ec1a2424",
+    "seal_type": "veribound-core",
+    "seal_version": "v1",
+    "signature": null
+  },
+  "verification": {
+    "structural_semantics_version": "v1",
+    "rupture_semantics_version": "v1",
+    "guardrails_enforced": true,
+    "verified_at_seal_time": true
+  }
+}

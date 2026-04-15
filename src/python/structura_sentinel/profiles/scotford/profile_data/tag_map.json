@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "tags": {
+    "PT-8812": {
+      "semantic_type": "pressure_sensor",
+      "unit": "psi",
+      "component_id": "R-101",
+      "region_id": "HC01-FeedLoop",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "reactor_pressure",
+      "sampling_class": "high_frequency",
+      "notes": "Reactor R-101 primary pressure measurement"
+    },
+    "PT-8801": {
+      "semantic_type": "pressure_sensor",
+      "unit": "psi",
+      "component_id": "P-204A",
+      "region_id": "HC01-HighPressure",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "pump_a_pressure",
+      "sampling_class": "high_frequency"
+    },
+    "PT-8802": {
+      "semantic_type": "pressure_sensor",
+      "unit": "psi",
+      "component_id": "P-204B",
+      "region_id": "HC01-HighPressure",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "pump_b_pressure",
+      "sampling_class": "high_frequency"
+    },
+    "FT-8801": {
+      "semantic_type": "flow_sensor",
+      "unit": "m3/h",
+      "component_id": "P-204A",
+      "region_id": "HC01-FeedLoop",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "feed_pump_a_flow",
+      "sampling_class": "high_frequency"
+    },
+    "FT-8802": {
+      "semantic_type": "flow_sensor",
+      "unit": "m3/h",
+      "component_id": "P-204B",
+      "region_id": "HC01-FeedLoop",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "feed_pump_b_flow",
+      "sampling_class": "high_frequency"
+    },
+    "TT-8801": {
+      "semantic_type": "temperature_sensor",
+      "unit": "degC",
+      "component_id": "E-401A",
+      "region_id": "HC01-FeedLoop",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "feed_exchanger_a_temp",
+      "sampling_class": "standard"
+    },
+    "TT-8802": {
+      "semantic_type": "temperature_sensor",
+      "unit": "degC",
+      "component_id": "E-401B",
+      "region_id": "HC01-FeedLoop",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "feed_exchanger_b_temp",
+      "sampling_class": "standard"
+    },
+    "LT-8801": {
+      "semantic_type": "level_sensor",
+      "unit": "m",
+      "component_id": "R-101",
+      "region_id": "HC01-FeedLoop",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "reactor_level",
+      "sampling_class": "standard"
+    },
+    "XV-8801": {
+      "semantic_type": "valve_state",
+      "unit": "bool",
+      "component_id": "XV-8801",
+      "region_id": "HC01-Containment",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "primary_block_valve",
+      "sampling_class": "event_driven"
+    },
+    "XV-8802": {
+      "semantic_type": "valve_state",
+      "unit": "bool",
+      "component_id": "XV-8802",
+      "region_id": "HC01-Containment",
+      "unit_id": "Hydrocracker-01",
+      "physical_role": "secondary_block_valve",
+      "sampling_class": "event_driven"
+    },
+    "PT-7001": {
+      "semantic_type": "pressure_sensor",
+      "unit": "psi",
+      "component_id": "Hydrotreater-01",
+      "region_id": "HT01-FeedLoop",
+      "unit_id": "Hydrotreater-01",
+      "physical_role": "ht_inlet_pressure",
+      "sampling_class": "high_frequency"
+    },
+    "FT-7001": {
+      "semantic_type": "flow_sensor",
+      "unit": "m3/h",
+      "component_id": "HT-Feed-01",
+      "region_id": "HT01-FeedLoop",
+      "unit_id": "Hydrotreater-01",
+      "physical_role": "ht_feed_flow",
+      "sampling_class": "high_frequency"
+    }
+  }
+}

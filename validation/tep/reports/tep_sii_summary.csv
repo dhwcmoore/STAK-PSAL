@@ -1,0 +1,5 @@
+case,fused_sj,mechanism,topology_stress,fault_onset_index,n_windows,sii_max_score,sii_first_watch,sii_first_high,sii_first_critical,sii_level_at_onset,watch_lead_time,high_lead_time,critical_lead_time,mem_short_final,mem_long_final,mem_burst_final,mem_cycle_final,mem_burden_final,dominant_memory_mode
+IDV0_nominal,SJ_SHIFT,CONTROLLED_INVARIANCE,0.0,160,185,3.8864,0,0,99,High,160,160,-335,0.3524,0.3525,0.0,0.0,0.2467,long_memory
+IDV1_transient,SJ_SHIFT,TRANSIENT_BREAK,0.1311,160,185,5.1748,2,18,28,Critical,150,70,20,0.0589,0.0816,0.0,0.0,0.048,long_memory
+IDV2_closed_loop,SJ_SHIFT,CONTROLLED_INVARIANCE,0.0108,160,185,4.7684,0,0,34,Nominal,160,160,-10,0.1453,0.164,0.0,0.0,0.1073,long_memory
+IDV6_collapse,SJ_RUPTURE,PERSISTENT_WEAKENING,0.9,160,185,5.0648,1,31,32,Critical,155,5,0,1.0,1.0,0.0,0.0,0.7,short_memory

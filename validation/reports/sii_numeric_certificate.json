@@ -1,0 +1,323 @@
+{
+  "metadata": {
+    "timestamp": "2026-04-10T04:30:17.613555+00:00",
+    "theorem": "sii_float_error Tmax Smax := 7 * u * Tmax + 6 * u * Smax",
+    "unit_roundoff": 1.1102230246251565e-16,
+    "certified_constant": "7.0 * u * Wmax + 6.0 * u * Smax",
+    "subnormal_note": "Inputs outside the normal regime (e.g. subnormals) are not bound by the standard relative error model."
+  },
+  "summary": {
+    "total_points_checked": 8617,
+    "deterministic_points_checked": 15,
+    "randomized_points_checked": 8602,
+    "worst_margin_ratio": 0.1306122448979591,
+    "violations_found": 0,
+    "worst_case_info": {
+      "case": "randomised_trial_5",
+      "index": 1,
+      "float_score": 3.2417540993712772,
+      "decimal_score": 3.2417540993712763,
+      "abs_error": 8.881784197001252e-16,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.1306122448979591,
+      "components": {
+        "strain": 0.16046693551187433,
+        "strain_velocity": 0.05711532510789838,
+        "rupture_tendency": 0.6689517671311769,
+        "topology_loss": 0.6922665606709745,
+        "propagation_risk": 0.5544974783088635,
+        "memory_burden": 0.6529486434201598,
+        "persistence_tendency": 0.08023346775593716
+      }
+    }
+  },
+  "deterministic_cases": [
+    {
+      "case": "clean_nominal_ramp",
+      "index": 0,
+      "float_score": 0.8630000000000001,
+      "decimal_score": 0.863,
+      "abs_error": 1.1102230246251565e-16,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.01632653061224489,
+      "components": {
+        "strain": 0.2,
+        "strain_velocity": 0.03999999999999998,
+        "rupture_tendency": 0.1,
+        "topology_loss": 0.08,
+        "propagation_risk": 0.05,
+        "memory_burden": 0.18,
+        "persistence_tendency": 0.2
+      }
+    },
+    {
+      "case": "clean_nominal_ramp",
+      "index": 1,
+      "float_score": 0.9447499999999999,
+      "decimal_score": 0.94475,
+      "abs_error": 1.1102230246251565e-16,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.01632653061224489,
+      "components": {
+        "strain": 0.24,
+        "strain_velocity": 0.044999999999999984,
+        "rupture_tendency": 0.12,
+        "topology_loss": 0.1,
+        "propagation_risk": 0.08,
+        "memory_burden": 0.2,
+        "persistence_tendency": 0.12
+      }
+    },
+    {
+      "case": "clean_nominal_ramp",
+      "index": 2,
+      "float_score": 1.0755833333333333,
+      "decimal_score": 1.0755833333333333,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.29,
+        "strain_velocity": 0.05499999999999999,
+        "rupture_tendency": 0.14,
+        "topology_loss": 0.12,
+        "propagation_risk": 0.1,
+        "memory_burden": 0.22,
+        "persistence_tendency": 0.09666666666666666
+      }
+    },
+    {
+      "case": "clean_nominal_ramp",
+      "index": 3,
+      "float_score": 1.2747500000000003,
+      "decimal_score": 1.27475,
+      "abs_error": 2.220446049250313e-16,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.03265306122448978,
+      "components": {
+        "strain": 0.35,
+        "strain_velocity": 0.065,
+        "rupture_tendency": 0.18,
+        "topology_loss": 0.14,
+        "propagation_risk": 0.12,
+        "memory_burden": 0.26,
+        "persistence_tendency": 0.0875
+      }
+    },
+    {
+      "case": "clean_nominal_ramp",
+      "index": 4,
+      "float_score": 1.4471999999999998,
+      "decimal_score": 1.4472,
+      "abs_error": 2.220446049250313e-16,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.03265306122448978,
+      "components": {
+        "strain": 0.42,
+        "strain_velocity": 0.07,
+        "rupture_tendency": 0.2,
+        "topology_loss": 0.15,
+        "propagation_risk": 0.14,
+        "memory_burden": 0.3,
+        "persistence_tendency": 0.08399999999999999
+      }
+    },
+    {
+      "case": "boundary_max_case",
+      "index": 0,
+      "float_score": 5.5785,
+      "decimal_score": 5.5785,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.85,
+        "strain_velocity": 0.050000000000000044,
+        "rupture_tendency": 0.9,
+        "topology_loss": 0.88,
+        "propagation_risk": 0.84,
+        "memory_burden": 0.86,
+        "persistence_tendency": 0.85
+      }
+    },
+    {
+      "case": "boundary_max_case",
+      "index": 1,
+      "float_score": 5.48625,
+      "decimal_score": 5.48625,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.9,
+        "strain_velocity": 0.044999999999999984,
+        "rupture_tendency": 0.94,
+        "topology_loss": 0.91,
+        "propagation_risk": 0.89,
+        "memory_burden": 0.9,
+        "persistence_tendency": 0.45
+      }
+    },
+    {
+      "case": "boundary_max_case",
+      "index": 2,
+      "float_score": 5.568416666666666,
+      "decimal_score": 5.568416666666667,
+      "abs_error": 8.881784197001252e-16,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.1306122448979591,
+      "components": {
+        "strain": 0.94,
+        "strain_velocity": 0.034999999999999976,
+        "rupture_tendency": 0.96,
+        "topology_loss": 0.95,
+        "propagation_risk": 0.93,
+        "memory_burden": 0.94,
+        "persistence_tendency": 0.3133333333333333
+      }
+    },
+    {
+      "case": "boundary_max_case",
+      "index": 3,
+      "float_score": 5.6472500000000005,
+      "decimal_score": 5.64725,
+      "abs_error": 8.881784197001252e-16,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.1306122448979591,
+      "components": {
+        "strain": 0.97,
+        "strain_velocity": 0.025000000000000022,
+        "rupture_tendency": 0.98,
+        "topology_loss": 0.97,
+        "propagation_risk": 0.96,
+        "memory_burden": 0.97,
+        "persistence_tendency": 0.2425
+      }
+    },
+    {
+      "case": "boundary_max_case",
+      "index": 4,
+      "float_score": 5.7074,
+      "decimal_score": 5.7074,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.99,
+        "strain_velocity": 0.020000000000000018,
+        "rupture_tendency": 0.99,
+        "topology_loss": 0.99,
+        "propagation_risk": 0.98,
+        "memory_burden": 0.99,
+        "persistence_tendency": 0.198
+      }
+    },
+    {
+      "case": "mixed_scale_case",
+      "index": 0,
+      "float_score": 0.2705,
+      "decimal_score": 0.2705,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.05,
+        "strain_velocity": 0.03,
+        "rupture_tendency": 0.01,
+        "topology_loss": 0.03,
+        "propagation_risk": 0.02,
+        "memory_burden": 0.1,
+        "persistence_tendency": 0.05
+      }
+    },
+    {
+      "case": "mixed_scale_case",
+      "index": 1,
+      "float_score": 0.53,
+      "decimal_score": 0.53,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.08,
+        "strain_velocity": 0.055,
+        "rupture_tendency": 0.1,
+        "topology_loss": 0.04,
+        "propagation_risk": 0.03,
+        "memory_burden": 0.18,
+        "persistence_tendency": 0.04
+      }
+    },
+    {
+      "case": "mixed_scale_case",
+      "index": 2,
+      "float_score": 0.8006666666666666,
+      "decimal_score": 0.8006666666666666,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.16,
+        "strain_velocity": 0.060000000000000005,
+        "rupture_tendency": 0.12,
+        "topology_loss": 0.1,
+        "propagation_risk": 0.08,
+        "memory_burden": 0.22,
+        "persistence_tendency": 0.05333333333333334
+      }
+    },
+    {
+      "case": "mixed_scale_case",
+      "index": 3,
+      "float_score": 1.848,
+      "decimal_score": 1.848,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.2,
+        "strain_velocity": 0.08,
+        "rupture_tendency": 0.5,
+        "topology_loss": 0.18,
+        "propagation_risk": 0.2,
+        "memory_burden": 0.55,
+        "persistence_tendency": 0.05
+      }
+    },
+    {
+      "case": "mixed_scale_case",
+      "index": 4,
+      "float_score": 3.0954,
+      "decimal_score": 3.0954,
+      "abs_error": 0.0,
+      "proved_bound": 6.800116025829087e-15,
+      "within_bound": true,
+      "margin_ratio": 0.0,
+      "components": {
+        "strain": 0.32,
+        "strain_velocity": 0.12,
+        "rupture_tendency": 0.85,
+        "topology_loss": 0.3,
+        "propagation_risk": 0.4,
+        "memory_burden": 0.9,
+        "persistence_tendency": 0.064
+      }
+    }
+  ],
+  "violations": []
+}

@@ -1,0 +1,12 @@
+(library
+ (name stak_psal_kernel)
+ (wrapped false)
+ (modules
+  stak_psal_kernel_types
+  stak_psal_kernel_ingest)
+ (libraries yojson))
+
+(executable
+ (name witness_gate)
+ (modules witness_gate)
+ (libraries stak_psal_kernel yojson))

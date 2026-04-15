@@ -1,0 +1,13 @@
+_build/
+*.cmx
+*.cmi
+*.cmo
+*.o
+*.a
+*.so
+*.exe
+*.log
+*.out
+__pycache__/
+*.pyc
+.DS_Store

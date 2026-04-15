@@ -1,0 +1,179 @@
+DIGEST 4d82d227d680887b7489226918113378
+Frupture_contract
+R417:420 Stdlib.Lists.List <> <> lib
+R422:425 Stdlib.Bool.Bool <> <> lib
+R427:431 Stdlib.Arith.Arith <> <> lib
+R433:435 Stdlib.micromega.Lia <> <> lib
+R445:457 Stdlib.Lists.List ListNotations <> mod
+sec 469:483 <> RuptureContract
+ind 499:520 <> rupture_classification
+constr 538:551 <> RC_EarlySignal
+constr 559:575 <> RC_PrimaryRupture
+constr 583:595 <> RC_Escalation
+scheme 499:520 <> rupture_classification_rect
+scheme 499:520 <> rupture_classification_ind
+scheme 499:520 <> rupture_classification_rec
+scheme 499:520 <> rupture_classification_sind
+rec 608:620 <> rupture_event
+proj 638:652 <> candidate_index
+proj 665:672 <> peak_rho
+proj 685:698 <> classification
+R656:658 Corelib.Init.Datatypes <> nat ind
+R676:678 Corelib.Init.Datatypes <> nat ind
+R702:723 rupture_contract <> rupture_classification ind
+ind 744:753 <> risk_level
+constr 771:776 <> RL_LOW
+constr 784:792 <> RL_MEDIUM
+constr 800:806 <> RL_HIGH
+constr 814:824 <> RL_CRITICAL
+scheme 744:753 <> risk_level_rect
+scheme 744:753 <> risk_level_ind
+scheme 744:753 <> risk_level_rec
+scheme 744:753 <> risk_level_sind
+def 841:866 <> rupture_classification_eqb
+R881:902 rupture_contract <> rupture_classification ind
+binder 875:875 <> a:9
+binder 877:877 <> b:10
+R907:910 Corelib.Init.Datatypes <> bool ind
+R928:928 rupture_contract <> b:10 var
+R925:925 rupture_contract <> a:9 var
+R941:954 rupture_contract <> RC_EarlySignal constr
+R957:970 rupture_contract <> RC_EarlySignal constr
+R975:978 Corelib.Init.Datatypes <> true constr
+R986:1002 rupture_contract <> RC_PrimaryRupture constr
+R1005:1021 rupture_contract <> RC_PrimaryRupture constr
+R1026:1029 Corelib.Init.Datatypes <> true constr
+R1037:1049 rupture_contract <> RC_Escalation constr
+R1052:1064 rupture_contract <> RC_Escalation constr
+R1069:1072 Corelib.Init.Datatypes <> true constr
+R1088:1092 Corelib.Init.Datatypes <> false constr
+def 1117:1130 <> risk_level_eqb
+R1139:1148 rupture_contract <> risk_level ind
+binder 1133:1133 <> a:13
+binder 1135:1135 <> b:14
+R1153:1156 Corelib.Init.Datatypes <> bool ind
+R1174:1174 rupture_contract <> b:14 var
+R1171:1171 rupture_contract <> a:13 var
+R1187:1192 rupture_contract <> RL_LOW constr
+R1195:1200 rupture_contract <> RL_LOW constr
+R1205:1208 Corelib.Init.Datatypes <> true constr
+R1216:1224 rupture_contract <> RL_MEDIUM constr
+R1227:1235 rupture_contract <> RL_MEDIUM constr
+R1240:1243 Corelib.Init.Datatypes <> true constr
+R1251:1257 rupture_contract <> RL_HIGH constr
+R1260:1266 rupture_contract <> RL_HIGH constr
+R1271:1274 Corelib.Init.Datatypes <> true constr
+R1282:1292 rupture_contract <> RL_CRITICAL constr
+R1295:1305 rupture_contract <> RL_CRITICAL constr
+R1310:1313 Corelib.Init.Datatypes <> true constr
+R1329:1333 Corelib.Init.Datatypes <> false constr
+def 1358:1371 <> has_escalation
+R1383:1386 Corelib.Init.Datatypes <> list ind
+R1388:1400 rupture_contract <> rupture_event rec
+binder 1374:1379 <> events:17
+R1405:1408 Corelib.Init.Datatypes <> bool ind
+R1417:1423 Stdlib.Lists.List <> existsb def
+R1510:1515 rupture_contract <> events:17 var
+binder 1436:1437 <> ev:18
+R1442:1467 rupture_contract <> rupture_classification_eqb def
+R1470:1483 rupture_contract <> classification proj
+R1485:1486 rupture_contract <> ev:18 var
+R1489:1501 rupture_contract <> RC_Escalation constr
+def 1703:1727 <> rupture_guardrail_accepts
+R1745:1748 Corelib.Init.Datatypes <> list ind
+R1750:1762 rupture_contract <> rupture_event rec
+binder 1736:1741 <> events:19
+R1777:1786 rupture_contract <> risk_level ind
+binder 1772:1773 <> rl:20
+R1791:1794 Corelib.Init.Datatypes <> bool ind
+R1803:1806 Corelib.Init.Datatypes <> negb def
+R1809:1812 Corelib.Init.Datatypes <> andb def
+R1839:1852 rupture_contract <> risk_level_eqb def
+R1854:1855 rupture_contract <> rl:20 var
+R1857:1862 rupture_contract <> RL_LOW constr
+R1815:1828 rupture_contract <> has_escalation def
+R1830:1835 rupture_contract <> events:19 var
+prf 1876:1894 <> risk_level_eqb_refl
+binder 1909:1910 <> rl:21
+R1933:1935 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1913:1926 rupture_contract <> risk_level_eqb def
+R1928:1929 rupture_contract <> rl:21 var
+R1931:1932 rupture_contract <> rl:21 var
+R1936:1939 Corelib.Init.Datatypes <> true constr
+prf 2008:2024 <> risk_level_eqb_eq
+binder 2039:2039 <> a:22
+binder 2041:2041 <> b:23
+R2075:2078 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2068:2070 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2050:2063 rupture_contract <> risk_level_eqb def
+R2065:2065 rupture_contract <> a:22 var
+R2067:2067 rupture_contract <> b:23 var
+R2071:2074 Corelib.Init.Datatypes <> true constr
+R2080:2082 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2079:2079 rupture_contract <> a:22 var
+R2083:2083 rupture_contract <> b:23 var
+prf 2191:2235 <> rupture_guardrail_rejects_low_when_escalation
+binder 2250:2255 <> events:24
+R2292:2301 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2285:2287 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2264:2277 rupture_contract <> has_escalation def
+R2279:2284 rupture_contract <> events:24 var
+R2288:2291 Corelib.Init.Datatypes <> true constr
+R2341:2343 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2302:2326 rupture_contract <> rupture_guardrail_accepts def
+R2328:2333 rupture_contract <> events:24 var
+R2335:2340 rupture_contract <> RL_LOW constr
+R2344:2348 Corelib.Init.Datatypes <> false constr
+R2395:2419 rupture_contract <> rupture_guardrail_accepts def
+prf 2486:2513 <> escalation_prevents_low_risk
+binder 2528:2533 <> events:25
+binder 2535:2536 <> rl:26
+R2573:2582 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2566:2568 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2545:2558 rupture_contract <> has_escalation def
+R2560:2565 rupture_contract <> events:25 var
+R2569:2572 Corelib.Init.Datatypes <> true constr
+R2625:2634 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2618:2620 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2583:2607 rupture_contract <> rupture_guardrail_accepts def
+R2609:2614 rupture_contract <> events:25 var
+R2616:2617 rupture_contract <> rl:26 var
+R2621:2624 Corelib.Init.Datatypes <> true constr
+R2637:2640 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R2635:2636 rupture_contract <> rl:26 var
+R2641:2646 rupture_contract <> RL_LOW constr
+R2724:2768 rupture_contract <> rupture_guardrail_rejects_low_when_escalation thm
+R2724:2768 rupture_contract <> rupture_guardrail_rejects_low_when_escalation thm
+def 3121:3138 <> guarded_risk_level
+R3156:3159 Corelib.Init.Datatypes <> list ind
+R3161:3173 rupture_contract <> rupture_event rec
+binder 3147:3152 <> events:27
+R3188:3197 rupture_contract <> risk_level ind
+binder 3183:3184 <> rl:28
+R3202:3207 Corelib.Init.Datatypes <> option ind
+R3209:3218 rupture_contract <> risk_level ind
+R3230:3254 rupture_contract <> rupture_guardrail_accepts def
+R3256:3261 rupture_contract <> events:27 var
+R3263:3264 rupture_contract <> rl:28 var
+R3284:3287 Corelib.Init.Datatypes <> None constr
+R3271:3274 Corelib.Init.Datatypes <> Some constr
+R3276:3277 rupture_contract <> rl:28 var
+prf 3301:3343 <> guarded_risk_level_not_low_under_escalation
+binder 3358:3363 <> events:29
+binder 3365:3366 <> rl:30
+R3403:3412 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3396:3398 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3375:3388 rupture_contract <> has_escalation def
+R3390:3395 rupture_contract <> events:29 var
+R3399:3402 Corelib.Init.Datatypes <> true constr
+R3441:3444 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R3413:3430 rupture_contract <> guarded_risk_level def
+R3432:3437 rupture_contract <> events:29 var
+R3439:3440 rupture_contract <> rl:30 var
+R3445:3448 Corelib.Init.Datatypes <> Some constr
+R3450:3455 rupture_contract <> RL_LOW constr
+R3505:3522 rupture_contract <> guarded_risk_level def
+R3539:3563 rupture_contract <> rupture_guardrail_accepts def
+R3539:3563 rupture_contract <> rupture_guardrail_accepts def
+R3649:3676 rupture_contract <> escalation_prevents_low_risk thm
+R3649:3676 rupture_contract <> escalation_prevents_low_risk thm
